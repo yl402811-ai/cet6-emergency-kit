@@ -1,0 +1,2266 @@
+# 《英语六级核心词》内文全（38 页词表，约 2127 个词条）
+
+> 来源：晓艳英语《英语六级核心词》内文 PDF（扫描件，40 页含封面与目录，正文原书 p.01–p.38）。
+> 本文件由 OCR 转录，保留原书「单词 + 词性 + 中文释义」；**音标为 IPA 特殊字符，OCR 无法可靠还原，故未收录**，需要音标请对照原件对应页码。
+> 个别汉字可能因扫描字迹被误识（如「入口」曾误作「人口」），存疑处请以原件为准。
+
+## Unit 1（原书 p.01–p.02）
+
+### 原书第 01 页
+
+- **ambition** n. 野心；雄心，抱负
+- **aggressive** adj. 好斗的，侵略的；有进取心的
+- **congress** n. 国会，议会；代表大会
+- **parliament** n. 议会，国会
+- **ambassador** n. 大使，使节；代表
+- **conquer** v. 战胜，征服；攻克
+- **eminent** adj. 杰出的，有名的；明显的
+- **prominent** adj. 突出的；卓越的，著名的；重要的
+- **outstanding** adj. 杰出的；突出的；重要的
+- **remark** n. 言论；评论 v. 谈到；评论
+- **comment** n. 评论；批评 v. 评论；表达意见
+- **commentary** n. 现场解说，实况报道；评注；批评
+- **commentator** n. 评论员；实况解说员
+- **brilliant** adj. 明亮的；巧妙的；聪颖的；使人印象深的
+- **fabulous** adj. 极好的，绝妙的；巨大的
+- **terrific** adj. 极好的；了不起的；巨大的
+- **grand** adj. 壮丽的，堂皇的；宏大的；极好的
+- **magnificent** adj. 壮丽的，宏伟的
+- **magnitude** n. 重大，重要性
+- **magnify** v. 放大，扩大；增强；夸大
+- **exception** n. 例外
+- **exceptional** adj. 杰出的；不寻常的，罕见的；特别的
+- **exemplary** adj. 典范的，可作榜样的
+- **instance** n. 例子，事例 v. 举······为例
+- **tremendous** adj. 巨大的，极大的；极好的
+- **coordinate** n. 坐标；套装 v. 使协调；使相互配合
+- **subordinate** n. 下属 adj. 下级的；次要的 v. 把······置于次要地位；使从属于···
+- **commonplace** n. 常见的事，平常的事；老生常谈， adj. 普通的
+- **surface** n. 表面 v. 升到水面；显露，暴露
+- **surf** v. 冲浪；漫游 n. 激浪
+- **surplus** n. 剩余，过剩 adj. 过剩的，剩余的
+- **surpass** v. 超过；胜过，优于
+- **transcend** v. 超出，超越
+- **precede** v. 先于，在······前面
+- **precedent** n. 前例，先例；惯例
+- **unprecedented** adj. 前所未有的，空前的
+- **predecessor** n. 前任，前辈；前身，原先的东西；被替代的事物
+- **concede** v. 承认；让步
+- **succeed** v. 成功，有成就：达到目的，实现目标；继任
+- **successor** n. 继承者，接任者；接替的事物
+- **succession** n. 连续的人（或事物）；一连串，一系列；继任，接替
+- **exceed** v. 超过（数目或数量）；超越（法律命令等的）限制
+- **exceedingly** adv. 极其，非常
+- **excess** n. 超过；过度，过分 adj. 过多的
+- **excessive** adj. 过多的，过度的
+- **recede** v. 逐渐远去；逐渐减弱；消退
+- **proceed** v. 继续做（或从事、进行）；前进
+- **procession** n. 队列；列队行进
+- **procedure** n. （正常）程序，步骤；手术
+- **ancestor** n. 祖先；原始种型；原型
+- **access** n. 进入权：使用权：入口，通道；到达进入；到达；使用；获取
+- **accessible** 易到达的；易进人的；易使用的；易接近的：平易近人的；易懂的
+- **accessory** n. 附件，附属品：配件：同谋
+
+### 原书第 02 页
+
+- **soar** v. 急升，猛增；高飞
+- **surge** n. v. 急剧上升；激增
+- **stable** adj. 稳定的，稳固的 n. 马既
+- **descend** v. 下降，下来；下斜；降临
+- **descent** n. 下降，降落；降临；斜坡；出身
+- **descendant** n. 后代
+- **offspring** n. 子女；后代；幼患
+- **inherit** v. 继承（遗产）；经遗传获得；接替，继任
+- **inherent** adj. 内在的，固有的
+- **coherent** adj. 连贯的，一致的；有条理的；清楚易懂的
+- **cohesion** n. 黏合，结合；凝聚性
+- **heir** n. 继承人；后
+- **heritage** n. 遗产
+- **legacy** n. 遗产；遗留问题；后遗症
+- **gene** n. 基因
+- **genre** n. 体裁；类型
+- **generate** v. 产生；引起
+- **homogeneous** adj. 同种类的
+- **degenerate** v. 使退化；恶化
+- **deteriorate** v. 恶化，退化
+- **terror** n. 惊恐，恐惧；恐怖活动
+- **terrify** v. 使恐惧，使害怕
+- **frighten** v. 使惊吓，使惊恐
+- **embody** v. 具体表现，体现；代表；包含；收录
+- **embed** v. 把······牢牢地嵌入（或插入、埋人）
+- **scare** n. 恐慌，惊吓，惊恐 v. 害怕；使惊恐
+- **panic** n. 惊慌，恐慌 v. （使）恐
+- **deter** v. 制止，阻止；威慢，使不敢
+- **alert** n. 警报；警戒，警惕 adj. 警觉的，警惕的 v. 向······报警；使警觉
+- **caution** n. 小心，谨慎；警告 v. 警告
+- **precaution** n. 预防措施，防备
+- **rise** n. 上涨，增高_ v. 上升，增长；起身；起义
+- **arise** v. 出现；产生；起身
+- **arouse** v. 唤醒；引起，激起
+- **raise** v. 提高，增加；举起；筹集；引起，导致；养育
+- **uprising** n. 起义，暴动
+- **praise** n. v. 称赞，赞美，表扬
+- **compliment** n. v. 赞扬，称赞
+- **appraise** v. 估量；评估；估价；作出评价
+- **prize** n. 奖品，奖赏 v. 珍视，高度重视
+- **comprise** v. 包括，包含；由······组成
+- **award** n. 奖品；奖金 v. 授予；给予奖励
+- **reward** n. 奖励；回报；报酬電 v. 奖赏；给以报酬
+- **ward** n. 病房 v. 防止，避免
+- **trophy** n. 奖品；奖杯；战利品
+- **catastrophe** n. 灾难，灾祸；困难
+- **applaud** v. 称赞；鼓掌，拍手喝彩
+- **celebrate** v. 庆祝，庆贺；赞美，颂扬
+- **celebrity** n. 名人，名流；名望，名誉；著名
+- **ceremony** n. 仪式，典礼
+- **ritual** 仪式，仪规，礼节：习惯
+- **uphold** v. 支持，维护；维持（原判）
+- **hoist** n. 起重机；吊车_ v. 吊起，升起，提起
+- **elevate** v. 举起，抬起；提拔，普升；提升
+- **eligible** adj. 有资格的；合格的；合适的
+- **element** n. 元素；因素，要素
+- **factor** n. 因素，要素_ v. 把······化为因素
+- **ingredient** n. 成分，原料；因素，要素
+- **ally** n. 同盟国；盟友 v. 与······结盟
+- **coalition** n. 联合政府；联合体，联盟；联合
+- **log** n. 原木；航海日志；日记 v. 记录；行驶；伐木
+- **barrier** n. 屏障，障碍物；关卡；分界线；隔窗
+- **timber** n. 树木，林木；木材，木料
+- **embarrass** v. 使尴尬，使难堪
+- **awkward** adj. 令人尴尬的；笨拙的
+- **barren** adj. 贫的；不育的；不结果实的；无效果的
+
+## Unit 2（原书 p.03–p.06）
+
+### 原书第 03 页
+
+- **bare** adj. 赤裸的，裸露的；光秃秃的 v. 揭开；脱掉
+- **bald** adj. 秀头的；光秃秃的；简单的；直截了当的
+- **bold** adj. 勇敢的，大胆的；鲁荞的
+- **cricket** n. 板球（运动）；蟠蜂
+- **emerge** v. 出现，浮现；暴露；幸存下来
+- **emergency** n. 突发事件，紧急情况 adj. 紧急的
+- **urgent** adj. 紧急的，急切的
+- **haste** n. 匆忙，仓促
+- **hasty** adj. 匆忙的；草率的
+- **submerge** v. 沧没，浸没；掩盖
+- **submarine** n. 潜艇 adj. 海底的；水下的
+- **marine** adj. 海洋的
+- **swamp** v. 使陷人；没 n. 沼泽（地）
+- **overwhelm** v. 压倒；击败；难以承受；没
+- **reel** n. 卷轴；卷盘；卷筒 v. 炫晕，天旋地转
+- **adore** v. 爱慕；热爱
+- **admire** v. 赞美；欣赏；钦佩
+- **eradicate** v. 根除，消灭；杜绝
+- **refrain** v. 克制；避免 n. 经常重复的评价
+- **regulate** v. 控制，管理；调整，调节
+- **regular** adj. 规则的；有规律的 n. 常客
+- **irregular** adj. 不整齐的；不规则的；不正常的
+- **deregulate** v. 解除控制，撤销管制
+- **ecology** n. 生态；生态学
+- **ecological** adj. 生态的；生态学的
+- **ecosystem** n. 生态系统
+- **system** n. 体系，制度；系统
+- **relative** n. 亲戚，亲属 adj. 相关联的；比较的，相对的
+- **correlate** v. 相互关联影响；相互依赖
+- **resort** n. 求助；旅游胜地 v. （～求助于，诉诸
+- **haunt** v. 索绕于脑际，使难以忘却 n. 常去的地方
+- **hound** n. 猎（狐）犬▪ v. 追踪；追逐；纠缠
+- **forth** adv. 向前：往外
+- **forthcoming** adj. 即将发生的，即将出现的
+- **forecast** n. v. 预测，预报
+- **cast** v. 投射；扔；浇铸 n. 演员表，全体演员；投，抛
+- **broadcast** v. 广播；散布，传播广播节目
+- **foretell** v. 预言，预测
+- **foremost** adj. 最重要的；最前的 adv. 首先
+- **beforehand** adv. 预先，事先
+- **foresee** v. 预料，预见，预知
+- **foresight** n. 深谋远虑；先见之明
+- **sight** n. 视力，视觉；景象 v. 看到，发现
+- **sightseeing** n. 观光
+- **oversight** n. 监督；疏忽，失察
+- **insight** n. 洞察力；领悟，了解
+- **horizon** n. 地平线；范围，视野
+- **orient** v. 确定方向；适应 n. 东方
+- **scene** n. 风景，景色；舞台布景；情景；现场
+- **scenario** n. 设想；方案；场景
+- **landscape** n. 风景，景色
+- **stalk** n. 茎，杆；柄_ v. 跟踪；町稍
+- **stem** 茎，梗 v. 阻止，過制；堵住；起源于
+- **limb** n. 肢，翼；大树枝
+
+### 原书第 04 页
+
+- **breast** n. 胸部.胸脯：（女子的）乳房
+- **abreast** adv. 并列，并排，并肩
+- **belly** n. 腹部；圆形或凸起部分
+- **weed** n. 杂草，野草 v. 除草
+- **yard** n. 院子；码（长度单位）
+- **insect** n. 昆虫
+- **vegetation** n. 植物，植被
+- **bleak** adj. 不乐观的，无望的；阴冷的；荒凉的
+- **blink** v. 泛眼睛；（灯光）闪烁 n. 胶眼
+- **brisk** adj. 轻快的；敏捷的；麻利的；清新的
+- **humid** adj. 温暖潮湿的，湿热的
+- **moist** adj. 潮湿的，湿润的
+- **damp** adj. 潮湿的 n. 潮湿，潮气 v. 使潮湿
+- **render** v. 使变得，使处于某状态；给予，回报；呈献
+- **surrender** v. 投降；自首；放弃，交出 n. 投降；屈服
+- **drought** n. 久旱：旱灾
+- **humble** adj. 谦逊的；卑微的
+- **tumble** n. 跌倒 v. 跌倒；倒塌；骤降
+- **humiliate** v. 羞唇，使丧失尊严
+- **humane** adj. 善良的，仁慈的；人道的
+- **humanist** n. 人文主义者；人文学者
+- **feminine** adj. 女性特有的，妇女的；阴性的
+- **famine** n. 凯荒，馄饿
+- **species** n. 种，物种
+- **exist** v. 存在；实际上有；生存
+- **irrigate** v. 灌溉
+- **irritable** adj. 急躁的，易怒的
+- **outrage** n. 愤怒，愤概；暴行 v. 使震怒，激怒
+- **temper** n. 脾气；心情
+- **temperament** n. 气质，票性；暴躁：喜怒无常
+- **inevitable** adj. 不可避免的；惯常的
+- **organ** n. （人体或动植物的）器官；风琴 （官方的）机构，机关
+- **organism** n. 生物；有机体；(尤指）微生物
+- **sanctuary** n. 避难所；屁护；鸟兽保护区，禁猎区；圣殿
+- **geology** n. 地质学；（某地区的）地质
+- **zoology** n. 动物学
+- **diagnose** v. 诊断(疾病）；判断
+- **clinic** n. 诊所；临床实习
+- **chronic** adj. 慢性的；长期的
+- **chronicle** n. 编年史，大事记 v. 把：··· 载人编年史；按事件顺序记载
+- **benign** adj. 善良的，和善的，慈祥的；良性的
+- **wholesome** adj. 有益健康的
+- **malice** n. 恶意；怨恨
+- **malicious** adj. 怀有恶意的，恶毒的
+- **malignant** adj. 恶性的；恶意的，恶毒的
+- **contagious** adj. 接触传染的
+- **acute** adj. 严重的；敏锐的；急性的
+- **fatal** adj. 致命的；灾难性的
+- **severe** adj. 十分严重的；严厉的，司刻的
+- **terminal** n. 航站楼；终点站；终端 adj. 晚期的
+- **perish** v. 死亡；丧失；漂灭，毁灭；碎裂
+- **destroy** v. 摧毁，毁灭；破坏
+- **devastate** v. 摧毁，毁灭；使震惊；使极为忧伤
+- **remedy** n. 治疗，疗法；解决办法 v. 改正；改进
+- **therapy** 治疗，疗法
+- **salvation** n. 解救；解救途径
+- **surgery** n. 外科手术；外科学
+- **surgeon** n. 外科医生
+- **physician** n. 医生，（尤指）内科医生
+- **medication** n. 药，药物
+- **tablet** n. 药片
+- **portable** adj. 便携式的；手提的 n. 手提电脑；便携式电视机
+
+### 原书第 05 页
+
+- **rescue** n. v. 营救，救援
+- **obscure** adj. 鲜为人知的；模糊的；费解的 v. 使模糊；使费解；遮蔽
+- **vague** adj. 模糊的，不清楚的
+- **secure** adj. 安全的；可靠的，稳固的 v. 保护，使安全
+- **consecutive** adj. 连续不断的
+- **carbohydrate** n. 碳水化合物
+- **saturate** v. 使湿透；使充满；使饱和
+- **drain** v. 使排 n. 排水；下水道；消耗出；使耗尽
+- **mud** n. 泥，淤泥
+- **dirt** n. 污物；泥土；灰尘；丑闻
+- **trench** n. 沟，渠；战壕；海沟
+- **renew** v. 重新开始；延长期限；更新
+- **refresh** v. 使恢复精力；使清凉；更新
+- **stale** adj. 不新鲜的:厌倦的；没有新意的
+- **outdated** adj. 过时的，陈旧的
+- **old-fashioned** adj. 陈旧的，过时的；守旧的
+- **update** n. 最新消息；更新 v. 使现代化；更新
+- **upgrade** v. 升级；提高；改进 n. 升级
+- **recur** v. 再发生；反复出现
+- **occur** v. 发生；出现
+- **curb** n. v. 控制，抑制；约束
+- **incur** v. 招致；遭受；引起
+- **resource** n. 资源；财力；资料；智谋
+- **recycle** v. 回收，再循环
+- **recyclable** adj. 可回收利用的，可再循环的
+- **triple** v. 成为三倍，使增至三倍。 adj. 三倍的
+- **tribe** n. 部落；一大群人
+- **trivial** adj. 不重要的，锁碎的，微不足道的
+- **via** prep. 经过；通过
+- **virtue** n. 美德；优点
+- **navigate** v. 导航；航行，航海
+- **deviate** v. 背离，偏离；违背
+- **indispensable** adj. 不可或缺的，必不可少的
+- **essence** n. 本质；精髓；精华；精油
+- **essential** n. 必需品；必不可少的东西；要素，要点 必不可少的；最基本的；本质的
+- **fundamental** adj. 根本的；基本的；必不可少的 n. 基本原理
+- **foundation** n. 基础；根据；创办；基金会；地基
+- **cornerstone** n. 基石；基础
+- **milestone** n. 重要事件；里程碑
+- **landmark** n. 地标；里程碑
+- **crucial** adj. 至关重要的，关键的
+- **cardinal** adj. 最重要的；基本的 n. 枢机主教；基数
+- **imperative** adj. 重要紧急的，迫切的 n. 重要紧急的事
+- **necessary** adj. 必需的，必要的
+- **necessitate** v. 使成为必要
+- **primary** adj. 主要的；最重要的；最初的美国）初选
+- **secondary** adj. 次要的；从属的；中学的
+- **primitive** adj. 原始的；本能的
+- **prime** adj. 最重要的，首要的；优质的 n. 盛年：鼎盛时期 v. 使（某人）做好准备
+- **prior** adj. 先前的；较早的；优先的；在······前面的
+- **priority** n. 优先事项，当务之急；优先权 adj. 优先的
+- **spot** n. 斑点；污渍；场所 v. 看见，注意到，发现
+- **pottery** n. 陶器；陶土；制陶手艺；制陶厂
+- **spotlight** n. 聚光灯 v. 使突出，使显眼
+- **potentia** n. 潜能，潜力。 adj. 潜在的，可能的
+- **permanent** adj. 永久的，永恒的
+- **perpetual** adj. 不间断的，持续的；永久的
+- **eternal** adj. 永恒的，永远的
+- **permeate** v. 弥漫，渗透；（观点、信念、感情等）感染
+- **blend** v. 使混合，融合 n. 混合物
+- **tangle** n. 乱糟糟的一堆；混乱；争吵 v. （使）缠结
+
+### 原书第 06 页
+
+- **mess** n. 肌脏；杂乱弄乱
+- **chaos** n. 混乱，杂乱
+- **chore** n. 日常事务；乏味无聊的工作
+- **disorder** n. 混乱，骚乱；失调
+- **joint** adj. 联合的，共同的 n. 关节；接头；接合处
+- **adjacent** adj. 比连的，邻近的
+- **compound** adj. 复 n. 混合物；化合物广合的 v. 使恶化，加重
+- **hybrid** n. 杂种动物；杂交植物；（不同事物的）混合物
+- **turbulent** adj. 动荡的，动乱的；涵涌的
+- **turmoil** n. 混乱；动乱；骚动；焦虑
+- **fluctuate** v. （大小、数量、质量等）波动，起伏
+- **stationary** adj. 不动的，静止的；固定的
+- **static** adj. 静止的；停滞的 n. 静电
+- **statute** n. 成文法；法规；章程，条例
+- **status** n. 地位；身份；状况
+- **statistic** n. 统计数字；统计资料；（一项）统计数据
+- **fierce** adj. 凶猛的；猛烈的，强烈的
+- **harsh** adj. 残酷的；严厉的；恶劣的
+- **rigorous** adj. 镇密的；严酷的；严格的
+- **rigo** n. 严酷；镇密，严谨
+- **savage** n. 野蛮人 v. 区猛地攻击（或伤害）；猛烈批评 adj. 凶残的；野蛮的
+- **bureau** n. （美国政府部门的）局，处，科；办事处；机构
+- **bureaucrat** n. 官傳主义者；官億
+- **headquarters** n. 总部，总公司；指挥部
+- **council** n. 政务委员会；地方议会
+- **institute** v. 制定（体系；政策等）；实行 n. 学院；研究所；机构
+- **institution** n. 机构；制度
+- **agent** n. 代理人，经纪人
+- **agency** n. 代理机构；（政府的）专门机构
+- **substitute** n. 代替者，代替物 v. （以：…···）代替，取代
+- **constituent** n. （选区的）选民；成分 adj. 组成的，构成的
+- **federal** adj. 联邦政府的
+- **commonwealthkpmenwele** n. 英联邦；联合体
+- **minister** n. （英国及其他许多国家的）部长；外交使节；大臣
+- **administer** v. 管理；治理；执行
+- **harness** v. 控制；给（马等）上挽具 n. 挽具，马具，系带
+- **ministry** 政府的）部；牧师
+- **secretary** n. 秘书；干事，文书；部长
+- **mayor** n. 市长
+- **official** adj. 公务的，公职的；正式的，官方的官员
+- **casual** adj. 随意的，偶然的；非正式的
+- **casualty** n. 伤员；受害者；急诊室
+- **knight** n. 骑士；爵士 v. 封（某人）为爵士
+- **delegate** n. 代表；参会人员 v. 授权；委派
+- **threshold** n. 门槛，门口；起点；开端
+- **propagate** v. 传播，宣传；繁殖
+- **propaganda** n. 宣传；鼓吹
+- **publicise** v. 宣传，推广
+- **vote** n. 选票；投票权 v. 选举，投票
+- **veto** n. 否决权禁止；反对，否定
+- **regime** n. 政权；政体；制度
+- **reign** n. （君主）统治时期；任期 v. 统治；当政
+- **loyal** adj. 忠诚的，忠实的
+- **royal** n. 王室成员。 adj. 王室的；皇家的
+- **salute** v. n. 敬礼；致敬
+- **sovereign** n. 君主；元首 adj. 有主权的；权力至高无上的
+- **emperor** n. 皇帝
+- **imperial** adj. 帝国的，皇帝的
+- **civil** adj. 国内的；公民的；平民的，民事的；有礼貌的
+- **civic** adj. 市政的；城市的；市民的
+- **civilian** n. 平民；老百姓 adj. 平民的
+
+## Unit 3（原书 p.07–p.09）
+
+### 原书第 07 页
+
+- **donate** v. 捐赠，赠予，捐献
+- **endow** v. 捐赠；资助
+- **charity** n. 慈善；慈善机构；宽容
+- **contribute** v. 捐献；捐赠；促成
+- **tribute** n. 礼物，赠品；贡品；致敬，悼念
+- **attribute** n. 属性，特征 v. 把······归因于···
+- **distribute** v. 分发，分配
+- **transmit** v. 传送，输送；传播；传染
+- **freight** n. 货物_运送（货物）
+- **admit** v. 承认；准许······进入；接收（人学
+- **admittedly** 诚然，无可否认
+- **acknowledge** v. 承认；告知收到；（公开）感谢
+- **permit** v. 允许，准许；使有可能 n. 许可证
+- **submit** v. 提交，呈递；服从
+- **submissive** adj. 服从的，驱服的；听话的
+- **commission** n. 委员会；佣金，回扣；(尤指艺术品）制作委托 v. 委托
+- **committee** n. 委员会
+- **dismiss** v. 拒绝考虑；开除，解雇；解散
+- **dismissal** n. 开除；不予理会
+- **mission** n. 使命，任务；使团，代表团
+- **summit** n. 顶点；山顶；首脑会议；峰会
+- **climax** n. 顶点，高潮
+- **peak** n. 顶点，高峰 v. 达到高峰，达到最高值 adj. 最高度的，高峰时期的
+- **emit** v. 发出；散发（光、热、声音、气等）
+- **omit** v. 删除；忽略；漏掉，遗漏
+- **intermittent** adj. 断断续续的，间歇的
+- **commit** v. 犯（罪或错误等）；承诺，保证
+- **suicide** n. 自杀
+- **pesticide** n. 杀虫剂，农药
+- **precise** adj. 准确的，精确的；明确的
+- **concise** adj. 简明的；简洁的
+- **subtle** adj. 微妙的，敏锐的
+- **sacrifice** n. 晒性；祭品晒性；献祭
+- **deadly** adj. 致命的；非常的。 adv. 极其，非常
+- **maintain** v. 维持，保持；保养；坚持（意见）
+- **maintenance** n. 维护；保养；维持；抚养费
+- **mainstream** n. 主流思想；主流群体
+- **remain** v. 继续；保持不变；剩下；留下
+- **remainder** n. 剩余物，剩余部分；差数；余数
+- **remnant** n. 残余部分，剩余部分
+- **retain** v. 保持；保留
+- **detain** v. 拘留；耽擦
+- **sustain** v. 维持（生命、生存）；支持；支撑，承受住
+- **attain** v. （通常指经过努力）获得；达到，实现
+- **entertain** v. （尤指在自己家中)招待；使快乐，娱乐
+- **pastime** n. 消遣，休闲活动
+- **recreation** n. 消遣，娱乐
+- **amuse** v. 逗乐，逗笑
+- **amaze** v. 使惊奇；使惊湾
+- **startle** v. 使惊吓，使吓一跳
+- **obtain** 尤指经努力）获得，赢得
+- **disturb** v. 打扰；弄乱；使不安
+- **disturbance** n. （受)干扰；骚乱
+- **offend** v. 得罪；冒犯；违反；犯罪
+- **defend** v. 防御；保卫
+- **intrude** v. 闯人，侵人；打扰
+- **invade** v. 侵略，人侵；涌人
+- **shield** n. 盾（牌)；保护人；掩护物 v. 保护
+- **helmet** n. 头盔，防护帽
+- **safeguard** n. 保障条款；保护措施 v. 保护，保卫
+- **guard** n. 卫兵，警卫；警戒，保卫 v. 守卫， 防守
+- **regard** n. 关注；尊重 v. 将······认为；看待；注视
+
+### 原书第 08 页
+
+- **regarding** prep. 关于，至于
+- **regardless** adv. 不顾；不管怎样
+- **endanger** v. 危及，危害
+- **hazard** n. 危险，危害 v. 冒······的风险
+- **harass** v. 侵扰；骚扰；不断攻击 （敌人）
+- **stake** n. 股份；赌注 v. 以······打赌；拿·····冒险
+- **venture** n. 投机活动；冒险事业，企业 v. 冒险：小心地说：谨慎地做
+- **adventure** n. 冒险，奇遇；大胆开拓
+- **experience** n. 经验；经历；体验 v. 经历，体验
+- **advent** n. （重要事件、人物、发明等的出现；到来
+- **vent** n. （空气、气体、液体的）出口，进口 v. 发泄（感情，尤指愤怒）
+- **ventilate** v. 使通风；（用呼吸机）给...· 供氧
+- **circulate** v. （使）循环：传播
+- **circuit** n. 环形道路；环行；电路；巡回
+- **whirl** n. 旋转：接连不断的活动 v. 旋转：光忽；（思绪）混乱
+- **gamble** n. 冒险 v. 冒险；赌博
+- **jeopardy** n. 危险，风险；危险处境
+- **peril** n. 巨大的危险，危难
+- **fortune** n. 机会，运气；巨款；命运
+- **misfortune** n. 不幸；不幸的事故；厄运
+- **mislead** v. 误导，引人政途
+- **steer** v. 驾驶；引导
+- **pretext** n. 借口，托辞
+- **protest** n. 抗议，反对；抗议活动 v. （公开)反对，抗议
+- **contest** n. 竞争；比赛 v. 争辩
+- **provoke** v. 激起，引起；激怒
+- **evoke** v. 引起，唤起（感情、记忆或形象）
+- **advocate** n. 支持者；辩护律师 v. 支持；提倡
+- **profound** adj. 巨大的；深远的；知识渊
+- **profile** n. 概述，简介；侧面轮，轮；面部的侧影
+- **previous** adj. 先前的，以前的
+- **prevalent** adj. 普遍存在的；盛行的，流行的
+- **pop** v. 蹦出；发出爆裂声。 adj. 流行的；通俗的 n. 流行音乐
+- **prevail** v. 盛行，流行；获胜，战胜，压倒
+- **avail** n. 效用；利益 v. 有帮助，有益；利用
+- **availability** n. 可用性；实用性
+- **proficient** adj. 熟练的；精通的；训练有素的
+- **artificial** adj. 人工的，人为的；虚假的
+- **sufficient** adj. 足够的，充足的
+- **suffice** v. 足够，足以
+- **efficient** adj. 效率高的；有能力的
+- **deficient** adj. 缺乏的；有缺陷的
+- **deficiency** n. 缺乏；缺点
+- **flaw** n. 瑕疵，缺点；错误；缺陷
+- **drawback** n. 缺点；不利条件
+- **setback** n. 挫折，阻碍
+- **handicap** n. 残疾；障碍，生理缺陷 v. 妨碍
+- **fault** n. 责任；过失；缺点；故障 v. 找出缺点
+- **default** n. 违约；拖欠；（术语）默认 v. 违约；不履行义务
+- **infringe** v. 违反（法律），侵犯（他人权利）
+- **breach** n. v. 违背；违反；破坏
+- **refer** v. 提到，谈及；参考，涉及
+- **reference** n. 谈及；参考，参考书目
+- **referee** n. 裁判员；介绍人；推荐人 v. 当裁判
+- **confer** v. 协商；授予（奖项、学位、荣誉或权利）
+- **fertile** adj. 肥沃的；能结果的
+- **infer** v. 推断；暗示
+- **denote** v. 意指；表示，代表
+
+### 原书第 09 页
+
+- **implication** n. 可能的影响（后果）；含意，暗示；牵涉，牵连
+- **implicit** adj. 含蓄的；内含的；隐含其中的
+- **explicit** adj. 清楚明确的；直截了当的
+- **exquisite** adj. 精美的，精致的；雅致的；敏锐的
+- **elicit** v. 引出；探出
+- **manifest** adj. 明显的 v. 表明；显现 显而易见的船、飞机的）旅客名单；货单
+- **indicate** v. 表明，显示；指出；指示
+- **indicative** adj. 象征的；表明的，指示的 n. （动词的）陈述语气
+- **indicator** n. 指示物；指示者；指针 （汽车的）转向指示灯
+- **demonstrate** v. 证明，说明；演示；示威游行；表现
+- **illustrate** 用示例、图画等）说明，解释
+- **deduce** v. 推论，推断，演绎
+- **introduce** v. 介绍；采用；引进
+- **deduct** v. 扣除，减去
+- **conduct** v. 组织；实施；引导；举止；指挥 n. 行为；经营方式；实施办法
+- **conducive** adj. 有助于······，有益于····
+- **induce** v. 劝诱，诱使；引起
+- **seduce** 引诱，诱惑；诱好；勾引
+- **lure** v. 引诱，诱惑；吸引
+- **tempt** 引诱，诱惑；愁患；利诱
+- **attempt** n. v. 企图，试图，尝试
+- **temptation** n. 引诱，诱惑
+- **inject** v. （给······）注射（药物等） （给…·····）投入（资金）
+- **project** n. 项目；方案；工程；计划 v. 预计，推想；计划；表现（自己）
+- **reject** v. 拒收；不录用；不予考虑，拒绝接受 n. 废品；不合格者，被拒收者
+- **refusal** n. 拒绝，回绝
+- **stuff** n. 东西，物品；事情 v. 装满；给······装馅；吃撑
+- **staff** n. 全体职员；拐杖
+- **personne** n. （组织或军队中的）人员，职员；人事部
+- **subject** v. 使顺从，使臣服 n. 主题；科目；（研究、采访等的）对象 adj. 可能受……····影响的；易遭受······的
+- **eject** v. 驱逐，逐出；喷射，射出
+- **visual** adj. 视力的，视觉的 n. 视觉资料
+- **devise** v. 设计，发明，想出
+- **device** n. 装置，仪器；手段
+- **revise** v. 改变，修改；复习；修订（文稿）
+- **visualise** v. 想象，构思，设想
+- **envisage** v. 设想，展望
+- **vision** n. 视力；视野；想象，幻想；（电视） 图像
+- **visible** adj. 看得见的，可见的；明显的
+- **interview** n. v. 面试；采访；会见
+- **preview** v. 预演；预展；写预评 n. 预映；预展
+- **interfere** v. 干涉，干预
+- **intervene** v. 干预，介人；打岔，插话；阻碍
+- **interact** v. 交流；交往；相互影响；相互作用
+- **interaction** n. 相互作用；交流；互动
+- **supervise** v. 监督；管理；指导
+- **supervisor** n. 监督人；指导者；主管
+- **monitor** n. 班长，监督员；显示器，监视器 v. 监视，监督；检查；监听
+- **superior** adj. （在品质上）更好的；更强的；（在级别、重要性或职位上）更高的 n. 级别（或地位、职位）更高的人：上级，上言
+- **inferior** adj. 级别低的，下级的；较差的，次的 n. （能力或地位）低于他人者；下属，下级
+- **superb** adj. 极佳的，卓越的，出色的
+
+## Unit 4（原书 p.10–p.13）
+
+### 原书第 10 页
+
+- **supreme** adj. （权力、重要性或影响力）… 最高的，至高无上的；（程度）很大的
+- **scholar** n. 学者；奖学金获得者
+- **expert** n. 专家，行家 adj. 专家的，内行的
+- **expertise** n. 专门知识，专门技能；专长
+- **mentor** n. 导师；顾问
+- **tutor** n. 导师，家庭教师 v. 辅导
+- **professor** n. 教授；（大学的）讲师，教员
+- **profession** n. 职业；行业；表白
+- **faculty** 高等院校的）系，院；全体教师；天赋；才能
+- **colleague** n. 同事；同億
+- **occupy** v. 使用，占用；忙着（做某事）
+- **occupatior** n. 职业，工作
+- **preoccupy** v. 使全神贯注；使日夜思考；使忧心仲仲
+- **confession** n. 供认，坦自；承认
+- **seminar** n. （大学教师带领学生作专题讨论的）研讨课；研讨会
+- **workshop** n. 研讨会；讲习班；车间，工场，作坊
+- **forum** n. 论坛，讨论会
+- **academic** n. 大学教师 adj. 学术的，学业的
+- **academy** n. 专科院校；（艺术、文学、科学等的）研究院；学会
+- **epidemic** n. 传染病；（坏事）泛滥，蔓延 adj. 流行的
+- **vaccine** n. 疫苗
+- **immune** adj. 有免疫力的；不受影响的；豁免的
+- **immunise** v. (尤指通过注射疫苗）使免疫
+- **insulate** v. 使隔热；使隔音；使绝缘；使免受（不良影响）；隔离
+- **religion** n. 宗教，宗教信仰
+- **section** n. 部分；部门；（书、报等的）节 v. 切开；做切片
+- **sector** n. （尤指商业、贸易等的）部门；行业；区域
+- **segment** n. 部分；瓣；弓形.分割；划分
+- **senior** adj. 级别（或地位）高的；资深的；年长的 n. 毕业班学生；老年人
+- **undergraduatei** n. （在读的）大学本科生
+- **bachelor** n. 未婚男子，单身汉；学士
+- **master** n. 大师，能手；主人，雇主；硕士 v. 精通；掌握；控制
+- **masterpiece** n. 代表作；杰作；名著
+- **grasp** n. 紧握；理解（力） v. 抓紧；理解，领会
+- **adolescent** n. 青少年
+- **adolescence** n. 青春期；青春
+- **idle** v. 无所事事；（发动机）空转 adj. 不工作的；空闲的；无所事事的
+- **private** adj. 私有的；秘密的，私人的
+- **whisper** n. 耳语，低语；谣言。 v. 耳语，低语，小声说
+- **gossip** n. 流言悲语；闲聊；爱说长道短的人 v. 说闲话
+- **mutter** n. 嘀咕；低语声 v. 嘀咕；（私下）抱怨，发牢驿
+- **image** n. 图像，影像；形象，声誉
+- **mature** adj. 成熟的；理智的，明白事理的；成年的；老练的
+- **premature** adj. 过早的；早产的；仓促的
+- **moral** n. 道德准则（标准）；寓意；教育意义 adj. 道德（上）的；品行端正的
+- **mortal** n. 凡人，普通人
+
+### 原书第 11 页
+
+- **campus** n. （大学、学院的）校园，校区
+- **campaign** n. 运动；战役電 v. 参加运动，领导运动
+- **scope** n. （活动、书籍等的）范围，领域；机会
+- **terrain** n. 地形，地势
+- **realm** n. 领域；王国
+- **sphere** n. 球形：范围，领域
+- **domain** n. （知识、活动的）领域，范围；领土
+- **hemisphere** n. （地球或大脑的）半球
+- **atmosphere** n. 大气层；气氛，氛围；气体
+- **circumstance** n. 环境；境遇；状况；命运；客观环境
+- **surround** v. 围绕；围住
+- **mood** n. 情绪；气氛，氛围
+- **climate** n. 气候（区）；环境气氛；风气，氛围
+- **universe** n. 宇宙；天地万物，万象
+- **universa** adj. 普遍的；全体的，全世界的
+- **widespread** adj. 分布广的；普遍的，广泛的
+- **anniversary** n. 周年纪念日
+- **annual** adj. 每年的，一年一次的 n. 年刊；一年生植物
+- **diverse** adj. 各种各样的，形形色色的
+- **divert** v. 使转向；使绕道；改变；转移 （某人）的注意力
+- **diversion** n. 转移，转向；消遣，娱乐；转移视线（或注意力）的事物
+- **converse** v. 交谈，谈话 adj. 相反的 n. 相反的事物 （事实的）反面
+- **controversy** n. 争议，论战；辩论
+- **conversation** n. （非正式的）交谈，谈话
+- **convert** v. （使)转变，转换；（使）改变（宗教或信仰） n. 贩依者
+- **invert** v. （使)倒转，颠倒，倒置
+- **reverse** n. 相反的情况（或事物）；倒挡 v. 颠倒；彻底转变，使反转；倒车；交换 adj. 相反的
+- **reversible** adj. 可逆的；可翻转的；可两面穿的，正反两用的
+- **adverse** adj. 不利的；有害的；反面的
+- **adversary** n. （辩论、战斗中的）敌手，对手
+- **versatile** adj. 多才多艺的；多功能的
+- **verse** 诗，诗节：韵文；歌曲的段落
+- **verbal** adj. 口头的，言语的
+- **vocal** adj. 噪音的；发声的；歌唱的，直言不讳的
+- **innovate** v. 创新，改革
+- **legend** n. 传说，传奇故事；传奇人物
+- **renovate** v. 修复；翻新；重新粉刷
+- **evolve** v. 进化；逐步发展；逐渐演变
+- **involve** v. 涉及；包含；需要；参与
+- **revolve** v. 旋转；环绕
+- **revolution** n. 革命，巨变；大变革
+- **revolt** n. 反抗；起义；造反 v. 叛逆；反抗，反叛
+- **renaissance** 尤指某种艺术形式、音乐形式等的）复兴
+- **revive** v. （使)苏醒，使复苏；重新上演
+- **vivid** adj. 生动的，逼真的；鲜艳的
+- **survive** v. 生存，幸存，生还
+- **reform** n. 改革，改良_ v. 改革，改进；改造（行为）
+- **conform** v. 遵守，遵从；相一致，相吻合
+- **uniform** n. 校服；制服
+- **platform** n. 站台；讲台；舞台；平台
+- **formula** 公式；配方
+- **formulate** v. 制定；规划；构想；确切表达
+- **formal** adj. 正规的，正式的；形式上的；整齐的
+- **inform** v. 通知，通告；了解，熟悉
+
+### 原书第 12 页
+
+- **inspect** v. 仔细检查，检验；视察
+- **inspector** n. 检查员，视察员，巡视员；警察）巡官
+- **expect** v. 预期；期待；要求，期望；猜想
+- **expectancy** n. 预期；期待；期望
+- **longevity** n. 长寿；持续时间
+- **prolong** v. 延长
+- **lengthy** adj. 长时间的；死长的
+- **aspect** n. 方面；方位；外观，外表
+- **suspect** adj. 可疑的 n. 犯罪嫌疑人有违法嫌疑的；不可信的 v. 猜想；怀疑
+- **suspicion** n. 怀疑，嫌疑
+- **susceptible** adj. 易受影响的；易得病的
+- **spectator** n. 观看者，观众
+- **respect** n. 尊敬；方面 v. 尊敬；遵守
+- **respective** adj. 分别的，各自的
+- **spectacular** adj. 壮观的；令人惊叹的壮观的场面；精彩的表演
+- **spectacle** n. 壮观的场面（景象）
+- **prosperity** n. 兴旺，繁荣，昌盛
+- **spectrum** n. （观点、人、情况等的）范围，幅度；光谱，频谱
+- **conspicuous** adj. 明显的，引人注目的
+- **despise** v. 鄂视，视
+- **scorn** n. v. 轻视，哪视，视
+- **perspective** n. 角度，观点，看法；透视法；景观
+- **stance** n. （公开表明的）观点，立场，看法；站姿
+- **standpoint** n. 立场，观点
+- **substance** n. 物质；主旨；实质
+- **stereotype** n. 刻板印象，老一套 v. 对······形成模式化（或类型化）的看法
+- **prototype** n. 原型，维形
+- **speculate** v. 猜测，推测；投机
+- **articulate** v. 清楚地表达；口齿清楚地讲 adj. 能说会道的；清楚的
+- **prospect** n. 前景，展望；希望；可能性 v. 勘探；寻找（商业机会）
+- **prospective** adj. 有望的；预期的；潜在的
+- **retrospect** n. 回顾，回想，追激往事
+- **portray** v. 描写，描绘；画（人物、景象等）；扮演（角色）
+- **sculpture** n. 雕像；雕塑品
+- **carve** v. 雕，刻
+- **describe** v. 描述，形容，描写
+- **depict** v. 描绘；描写，描述，刻画
+- **ascribe** v. 把······归因于
+- **prescribe** v. 给······开药（开处方）；规定
+- **subscribe** v. 订购；订阅；申请；报名；认购（股份）
+- **subscription** 报刊等的）订阅费；订阅；捐助
+- **script** n. 剧本，讲稿；笔迹，手迹 v. 写剧本
+- **manuscript** n. 手稿，原稿；手抄本
+- **transcript** n. 抄本；誉本
+- **manual** adj. 手工的；手动的；体力的 n. 说明书，使用手册
+- **manufacture** v. （用机器)大量生产，成批制造 n. 大量制造；批量生产
+- **manufacturer** n. 生产者，制造者，生产商
+- **mandate** v. 强制执行；授权 n. 授权 （政府的）任期；委托书
+- **emancipate** v. 解放；使不受（法律、政治或社会的）束缚
+- **manoeuvre** n. 机动动作；策略，手段
+- **maneuver** v. 操纵，控制
+- **affection** n. 感情；喜爱；爱情
+- **facility** n. 设备，设施；天赋，才能
+- **infect** v. 传染；影响
+- **defect** n. 缺点，缺降 v. 背叛，叛变
+- **effect** n. 生效；效果 v. 实现；引起
+- **void** adj. 无效的；缺乏······的 n. 空虚感；空白 v. 使无效
+- **fake** n. 假货；骗子 adj. 假的 v. 伪造
+
+### 原书第 13 页
+
+- **perceive** v. 看待；察觉，发觉
+- **conceive** v. 设想，构思；怀孕
+- **conception** n. 构思，设想；概念
+- **detect** v. 发现；查明；侦察出
+- **scout** n. 侦察员：侦察机（舰）1 v. 搜索，侦察
+- **appeal** n. 呼呼，悬求；上诉 v. 有吸引力；呼呼；上诉 v. 使大为震惊，使惊骏
+- **accuse** v. 控告，控诉；遣责
+- **blame** v. 责备，责怪；把······归叠于 n. 责备；（坏事或错事的）责任
+- **verdict** n. （法庭作出的）裁定，裁决；决定；意见
+- **convict** v. 定罪，证明······有罪 n. 已决犯，服刑因犯
+- **indict** v. 控告，起诉
+- **guilt** n. 内疚；犯罪，罪行
+- **crime** n. 犯罪，犯罪行为
+- **discriminate** v. 区分，辨别：歧视；偏祖
+- **prison** n. 监狱，牢笼；监禁
+- **imprison** v. 监禁，关押：束缚
+- **blackmail** n. v. 勒索，敲诈；胁迫
+- **kidnap** v. n. 劫持；绑架
+- **hijack** v. 劫持；操纵
+- **hack** n. 砍，；人侵 v. 砍，；非法侵人（他人的计算机系统）
+- **database** n. （储存在计算机中的）数据库
+- **smuggle** 走私，偷运
+- **rob** v. 抢劫，掠夺；盗取
+- **grab** n. 抓取；抢夺_ v. 抓住；搜取
+- **snatch** n. 抓；抢夺 v. 一把抓起，一下夺过
+- **snap** n. （尤指关上或断裂的声音）啪嗒声，咔察声 v. 拍照；（使）断裂， adj. 仓促的
+- **penalty** n. 惩罚，处罚；害处
+- **sue** v. 控告；提起诉讼
+- **ensue** v. 接着发生；因而产生
+- **lawsuit** n. 诉讼，起诉
+- **prove** v. 证明，证实；显示
+- **proof** n. 证据；证明 adj. 能抵御的，能防范的電 v. 把（某材料）作防水（油）处理
+- **approve** v. 赞成，同意；批准
+- **sanction** n. 批准，同意；制裁 v. 批准，同意
+- **testimony** n. 证据；(尤指法庭上的）证词
+- **testify** 尤指出庭）作证，证明
+- **witness** n. 证人，目击者；证据 v. 目击；为······作证
+- **evidence** n. 证据；迹象
+- **rebel** n. 反叛者 v. 造反；反抗；背叛
+- **valid** adj. 有效的；合理的，正当的
+- **invalid** adj. 无效的；站不住脚的 n. 病弱者
+- **legal** adj. 与法律有关的；合法的
+- **illegal** adj. 不合法的；非法的 n. 非法移民；非法劳工
+- **legitimate** adj. 正当合理的；合法的
+- **legislate** v. 制定法律，立法
+- **enact** v. 扮演；通过（法律)；实施
+- **execute** v. (尤指依法）处决；执行
+- **executive** n. 经理，主管；行政领导 adj. 行政的，管理的
+- **persecute** v. 迫害，残害；骚扰
+- **prosecute** v. 起诉，控告；检举
+- **sequence** n. 一系列；顺序，次序 v. 按顺序排列
+- **consequence** n. 结果，后果；重要性
+- **subsequent** adj. 随后的；后来的
+- **judge** n. 法官；裁判员；鉴定人 v. 判断，断定
+- **judicial** adj. 审判的；法庭的，法官的；司法的
+- **justice** n. 公平；正义；司法制度；审判
+- **justify** v. 证明…·····是正当的；为··· 辩护
+- **adjust** v. 适应；调整，调节；（使）习惯
+- **court** n. 法院，法庭；球场 v. 讨好，争取；招致；恋爱
+
+## Unit 5（原书 p.14–p.17）
+
+### 原书第 14 页
+
+- **jury** n. 陪审团
+- **judiciary** n. 审判人员；司法部门；司法系统
+- **jurisdiction** n. 司法权，审判权；管辖权；管辖范围
+- **outlaw** v. 宣布······不合法，使·····成为非法 n. 亡命徒，逃犯
+- **attorney** n. 律师：代理人
+- **entrust** v. 委托，托付
+- **trial** n. 审判；试验，试用 v. 测试，试验
+- **condemn** v. 遣责；宣判；证明······有罪
+- **warrant** n. 授权令；许可；正当理由
+- **ascertain** v. 查明，弄清
+- **certify** v. （尤指书面）证明，证实
+- **certificate** n. 证明(书）；（毕业）文凭；合格证书
+- **diploma** n. 文凭课程；毕业文凭
+- **thesis** n. 论文，毕业论文；论题
+- **diplomat** n. 外交官；善于交际的人，圆通的人
+- **verify** v. 核实，证实，证明
+- **rectify** v. 矫正，纠正，改正
+- **simplify** v. 使简化
+- **purify** v. 使（某物）洁净，净化
+- **crystal** n. 水晶；结晶体 adj. 清澈透明的
+- **clarify** v. 澄清，闸明
+- **classify** v. 将······分类，将······归入类（一个等级）
+- **classified** adj. 分类的，归类的；（资料、文件等）机密的
+- **classic** adj. 最优秀的，第一流的；典型的 n. 经典作品，名著，杰作
+- **grade** n. 品级；级别；成绩；年级 v. 将······分等级；给…·...评分
+- **warranty** n. （商品）保用卡，保修单
+- **tenant** n. 房客；租户；佣户
+- **abundant** adj. 大量的，充裕的
+- **abundance** n. 大量，充裕
+- **ample** adj. 足够的，丰裕的；硕大的
+- **sample** n. 样本，样品 v. 抽样检验；取样：尝试，体验
+- **scarce** adj. 缺乏的，稀少的
+- **scarcity** n. 缺乏，稀少
+- **carton** n. （尤指装食品或液体的）硬纸盒，塑料罐；硬纸盒（或塑料盒）所装物品
+- **scar** n. 伤疤，伤痕． v. 在······上结疤
+- **quantity** n. 数量；众多
+- **quality** n. 质量，品质
+- **ratify** v. 正式批准；使正式生效
+- **rating** n. 等级；评分；收视率
+- **ratio** n. 比率；比例
+- **ration** n. 配给量；正常量_ v. 定量供应；配给
+- **modify** v. 更改，改进；修改
+- **alter** v. （使)改变，更改
+- **alternate** n. 代替者；候补者 v. 使交替；使轮流 adj. 交替的
+- **vary** v. 相异；变化
+- **variation** n. 差异；变化；变更
+- **shift** v. 转移，转变 n. 转变；（轮或换）班
+- **draft** n. 草稿，草案，草图_ v. 起草，草拟
+- **bill** n. 账单；议案，法案；票据
+- **mend** v. 修理；缝补
+- **amend** v. 修正，修订（法律文件、声明等）
+- **commend** 尤指公开地）赞扬，表扬；推荐，举荐
+- **recommend** v. 推荐，举荐；建议，劝告
+
+### 原书第 15 页
+
+- **qualify** v. 取得资格（或学历）；使合格；使具备资格
+- **quantify** v. 量化
+- **unify** v. 统一；使成一体
+- **unite** v. 联合，联手；联结，统一
+- **reunite** v. （使）再结合，再联合；（使） 重逢
+- **specify** v. 具体说明；明确规定；详述
+- **specific** adj. 特定的；明确的；具体的；特有的
+- **special** adj. 特殊的，特别的；不寻常的
+- **speciality** n. 特产；专业；专长
+- **especially** adv. 尤其；特别；专门；非常
+- **specimen** n. 样品；样本，标本
+- **bust** n. 半身像；突击检查 v. 打破，摔碎；突击搜查 adj. 破产的；破的
+- **burst** v. 爆炸，爆裂；突然发生 n. 爆炸；突发
+- **robust** adj. 强健的，强壮的，结实的；坚定的，稳固的
+- **blast** n. 一阵疾风；爆炸；响亮的声音 v. 炸毁；爆破；突然发出巨响；抓击
+- **plastic** n. 塑料。 adj. 塑料制的；可塑的
+- **elastic** adj. 有弹性的；灵活的 n. 橡皮圈
+- **flexible** adj. 柔韧的，易弯曲的；灵活的，可通融的
+- **reflect** v. 反射；反映；反省
+- **distort** v. 使变形，扭曲；歪曲，曲解
+- **retort** v. 反驳，回嘴 n. 回应，反驳
+- **torture** n. 拷打，拷问；折磨 v. 拷打，拷问；使痛苦
+- **breakdown** n. （汽车或机器的）故障，损坏：（关系的）破裂；失败
+- **bankrupt** n. 破产者 v. 使破产 adj. 破产的，倒闭的
+- **deficit** n. 赤字，亏损，逆差
+- **interrupt** v. 打断(某人的）讲话；打扰；使中断
+- **disrupt** v. 扰乱，使混乱，打乱
+- **abrupt** adj. 突然的，意外的；粗鲁的，生硬的
+- **corrupt** v. 使腐化；破坏 adj. 腐败的；不道德的
+- **rot** n. 腐烂；腐败女 v. （使）腐烂，（使） 腐败
+- **rotate** v. （使)旋转，（使）转动；由··· 轮值
+- **erode** v. 腐蚀；风化；逐渐毁坏；削弱
+- **decay** v. （力量、影响等）衰弱，衰退 （使）腐烂，腐朽
+- **bribe** n. 赔赔 v. 赔赔，收买
+- **debt** n. 借款，欠款，债务
+- **indebted** adj. 负债的；感激的，蒙恩的
+- **levy** n. 征收额：税款 v. 征收，征（税）
+- **lever** n. 操纵杆，杠杆；方法，手段 v. （用杠杆）撬动
+- **inflate** v. 使充气，膨胀
+- **shrink** v. （使)缩水，（使）缩小，（使）收缩；减少；退缩
+- **fade** v. 褪色：逐渐消失，淡出
+- **shred** n. 细条，碎片；一丁点 v. 把······撕成碎片：把（文件）放进碎纸机粉碎
+- **sheet** n. 床单，被单；纸张；薄片，一片
+- **shell** n. 壳；贝壳；炮弹
+- **coast** n. 海岸，海滨
+- **deposit** n. 押金，订金；存款；沉积物 v. 使沉积；将（钱）存人（银行）
+- **compose** v. 组成，构成；作曲，创作
+- **composite** n. 合成物，混合物；复合材料 adj. 合成的
+- **compile** v. 编写，编答；汇编，编译
+- **pile** n. 擦，堆；成堆的东西 v. 堆放，叠放
+- **file** n. 文件夹；卷宗；档案 v. （把文件等）归档；提起（诉讼）；提出（申请）
+- **posture** n. （坐、立的）姿势；态度，立场 v. 故作姿态
+- **propose** v. 提议，建议；打算；求婚
+
+### 原书第 16 页
+
+- **position** n. 观点，立场；位置，地方；职务
+- **expose** v. 使接触；暴露，揭露
+- **exposition** n. 解释，说明，阐述；商品交易会，产品博览会
+- **dispose** v. 使倾向于；布置，安排；处理，扔掉
+- **impose** v. 推行，采用；强制实行，把··· 强加于
+- **oppose** v. 反对，对抗；与······角逐
+- **opposite** adj. 对面的，相反的 n. 对立面，反面
+- **opponent** n. 对手，竞争者；反对者
+- **component** n. 组成部分；成分，部件
+- **exponent** n. 拥护者，倡导者；能手，大师；指数
+- **rival** n. 竞争对手 v. 与······相匹敌，比得上
+- **positive** adj. 赞同的；积极乐观的，有信心的；积极的
+- **negative** adj. 有害的，消极的，负面的；否定的
+- **optimistic** adj. 乐观的，乐观主义的
+- **passive** adj. 被动的，消极的
+- **reluctant** adj. 不情愿的
+- **attitude** n. 态度，看法；姿势
+- **latitude** n. 纬度；选择（做什么事或做事方式）的自由
+- **aptitude** n. 天资，天赋
+- **export** n. 出口，输出；出口产品 v. 出口，输出；传播
+- **import** n. 进口，输入的产品或劳务 v. 进口，输入
+- **porter** n. 行李员，搬运工；护工；门卫
+- **deport** v. 驱逐出境，递解出境
+- **support** n. 支持，拥护；支撑物 v. 支持；支撑；养活
+- **endorse** v. （公开）赞同，支持，认可
+- **transport** n. 交通运输系统；运输工具 v. 运输
+- **proportion** n. 比例；部分，份额
+- **opportunity** n. 机会；时机
+- **porch** n. 门廊，走廊
+- **portfolio** n. 文件夹；公文包；投资组合；作品集
+- **deem** v. 认为，相信
+- **assert** v. （坚决)主张；断言
+- **insert** v. 插人，放进；（在文件或文稿中加入 n. （夹在报刊中的）插页广告；插人物
+- **claim** n. 声明，宣称；索赔 v. 宣称，声称；断言
+- **exclaim** v. （尤因强烈的情感或痛苦而）惊叫，呼喊
+- **acclaim** v. 称赞，为······喝彩；推崇
+- **proclaim** v. 宣布，宣告；声明
+- **proclamation** n. 宣言；公告；声明
+- **declare** v. 公布，宣布，宣告
+- **allege** v. （未经证实的）宣称，指控
+- **pledge** v. 作保证，发誓 n. 保证，诺言
+- **swear** v. 发誓，宣誓；谊咒
+- **VOW** n. 誓言；誓约 v. 发誓，立誓
+- **assure** v. 使确信，向······保证；确保
+- **reassure** v. 使······安心；打消·····的疑虑
+- **ensure** v. 保证，确保
+- **insure** v. 投保，给······保险；接受投保，承保
+- **guarantee** n. 保证；担保；保证金；抵押品 v. 保证；担保
+- **persuade** v. 劝说，说服；使信服
+- **promise** n. 保证，诺言，承诺；迹象_ v. 承诺；答应；保证；预示······可能发生
+- **promising** adj. 大有希望的，很有前途的
+- **premise** n. 前提
+- **compromise** n. 妥协，折中，折中办法 （协议） v. 妥协，让步；放弃（原则）
+- **infinite** adj. 无限的，无穷的
+
+### 原书第 17 页
+
+- **define** v. 解释，说明；给….....下定义；阐明，界定
+- **definite** adj. 肯定的，确定的；明显的，清楚的
+- **definition** n. 解释；定义
+- **indefinite** adj. 模糊不清的，不明确的；无限期的
+- **refine** v. 精炼，提炼；改进
+- **refinery** n. 炼油厂，提炼厂，精炼厂，精制厂 v. 蒸馏；用蒸馏法提取；提炼；浓缩
+- **confine** v. 约束，限定，限制；使离不开
+- **restrain** v. 阻止，制止，约束
+- **constrain** v. 阻止；限制
+- **stifle** v. 阻止，抑制，压抑（感情）：（使） 感到室息
+- **strain** n. 焦虑，紧张；负担；拉力 v. 拉伤；竭力：用力推（或拉），拉紧；使过劳
+- **chil** adj. 寒冷的，冷刚艘的 n. 寒冷；寒意
+- **thermal** adj. 热的，保暖的，温暖的
+- **cosy** adj. 暖和舒适的；密切的，亲密无 间的；轻易得到的，轻松的
+- **block** n. 大块；街区；大楼；阻碍物 v. 阻碍；堵塞
+- **bloc** n. 集团，阵营
+- **company** n. 公司；陪伴；剧团；同伴
+- **accompany** v. 陪伴；伴随；为…．．．.伴奏
+- **companion** n. 伴侣，同伴；陪伴
+- **multiply** v. 乘；（使)成倍增加；（使）大大增加；繁殖
+- **multiple** adj. 数量多的；多种的 n. 倍数
+- **multitude** n. 众多，大量；群众，民众
+- **affiliate** n. 附属机构，分公司 v. 使隶属，使并人
+- **auxiliary** adj. 辅助的；备用的 n. 助动词；辅助人员
+- **affix** n. 词缀 v. 粘上，贴上；附上
+- **affirm** v. 肯定属实；申明；断言
+- **enterprise** n. 公司，企业
+- **entrepreneur** n. 创业者，企业家
+- **commerce** n. 商业，贸易
+- **commodity** n. 商品；有用的东西，有使用价值的事物
+- **merchant** n. 商人，批发商
+- **merchandise** n. 商品，货品
+- **sale** n. 出售，销售；销售量；特价销售
+- **wholesale** n. 批发 adj. 大规模的；批发的 adv. 批量地
+- **retail** n. 零售 v. 零售 adv. 以零售方式
+- **entail** v. 牵涉；需要，使必要
+- **afford** v. 买得起；（有时间）做；承担得起 （后果）
+- **purchase** n. 买；购买的物品 v. 买，购买
+- **board** n. 板，木板；董事会_ v. 登上（公共汽车，飞机等）
+- **corporation** n. （大）公司，企业
+- **incorporate** v. 将······并入，包含
+- **compete** v. 参加比赛；竞争
+- **competent** adj. 有能力的，能胜任的
+- **competence** n. 能力；技能
+- **versus** prep. （比赛或诉讼中）… 对······
+- **operate** v. 经营，营业；操作；动手术
+- **cooperate** v. 合作；协作
+- **cooperative** n. 合作企业；合作性组织 adj. 合作的，同心协力的；协助的，配合的
+- **collaborate** v. 合作，协作
+- **elaborate** v. 详细描述；精心制作
+- **subsidy** n. 补贴，补助金·津贴
+- **allowance** n. 津贴，补贴；零用钱
+- **bonus** n. 奖金，红利；意外收获，额外的好处
+- **dole** n. 失业救济金 v. （～发放，发给；施舍
+
+## Unit 6（原书 p.18–p.21）
+
+### 原书第 18 页
+
+- **privilege** n. 特殊待遇；权势 v. 给予特权；特别优待
+- **privileged** adj. 有特权的，受特别优待的；荣幸的
+- **avenue** n. 大街；林荫道
+- **revenue** n. 税收收人；收人，收益
+- **inventory** n. 清单；存货，库存 v. 开列清单
+- **revenge** n. 报复，报仇 v. 报复，为··.. 报仇
+- **bypass** n. 旁路 v. 避开，绕······而行；绕过（规定、制度或某个官员）
+- **whereby** adv. 凭此，借以，由于
+- **freeway** n. （美国）高速公路
+- **aisle** 走道，过道
+- **recipe** n. 烹饪法，食谱；秘诀
+- **reciprocal** adj. 互惠的，相互的
+- **edible** adj. 可以食用的
+- **poison** n. 毒药，毒素 v. 毒害，下毒
+- **toxic** adj. 有毒的，引起中毒的
+- **dioxide** n. 二氧化物
+- **cocaine** n. 可卡因
+- **fibre** n. （食物的）纤维素；（布绳的） 纤维
+- **vitamin** n. 维生素
+- **well-being** n. 健康，舒适，幸福；（国家的） 繁荣
+- **diet** n. 日常饮食，日常食物 v. 节食
+- **calorie** n. 卡路里，热量
+- **nutrition** n. 营养，滋养；营养学
+- **nurture** v. 养育，培育，培养（感情等）；帮助
+- **nourish** v. 滋养；培养（感情、观念或信念） 保持，怀有
+- **foster** v. 促进，培养；抚育，照料
+- **rear** v. 抚养，培养。 adj. 后面的 n. 后面
+- **underline** v. 在（词语等下）画线；强调，使突出
+- **undermine** v. 逐渐削弱；从根基处破坏
+- **undergo** v. 经历，遭受
+- **undertake** v. 承担，担任；从事；答应
+- **deadline** n. 截止日期，最后期限
+- **guideline** n. 指导方针，指导原则，行动纲领，准则
+- **skyline** n. 轮廓线，天际线
+- **streamline** v. 使成流线型；使（系统、机构等）效率更高：精简
+- **align** v. （尤指)成一直线；使一致；与······结盟
+- **cultivate** v. 耕作；培育，培养
+- **breed** v. 饲养，培育；孕育
+- **pasta** n. 意大利面食
+- **beverage** n. （除水以外的）饮料
+- **cocktail** n. 鸡尾酒
+- **cafeteria** n. 自助餐厅，自助食堂
+- **relish** n. 享受，乐趣；调味汗 v. 喜爱，喜欢
+- **scent** n. 香味；臭气，气味 v. 闻到；预感
+- **perfume** n. 香水；芳香；香料
+- **fragrant** adj. 香的，芳香的
+- **odo** n. (尤指难闻的）气味；臭味
+- **territory** n. 领土；地盘
+- **dormitory** n. 集体宿舍；学生宿舍
+- **lavatory** n. 洗手间，厕所
+- **gallery** n. 画廊；走廊
+- **grocery** n. 食品杂货店
+- **scenery** n. 风景，景色；舞台布景
+- **nursery** n. 托儿所，幼儿园；儿童房
+- **local** n. 本地人 adj. 当地的
+- **locate** v. 找出······的具体位置；把：·· 设置在；位于
+
+### 原书第 19 页
+
+- **situate** v. 使位于······；把······跟······联系起来考虑
+- **situation** n. 情况，状况；位置
+- **urban** adj. 城市的；都市的；城镇的
+- **suburb** n. 市郊，郊区
+- **downtown** adv. 在市中心 adj. 市中心的
+- **metropolitan** adj. 大城市的，大都会的；本土的
+- **continent** n. 大陆，洲
+- **current** adj. 当前的；流行的 n. （海洋或江河的）水流；电流
+- **currency** n. 流行；通货；货币
+- **monetary** adj. 货币的，钱的(尤指一国的货币）
+- **harmony** n. 融洽，和谐
+- **loan** n. 贷款
+- **landlord** n. 地主；房东；店主
+- **estate** n. 住宅区；工业区；（通常指农村的）大片私有土地；个人财产（尤指遗产
+- **wealth** n. 财产，财富；大量
+- **treasure** n. 珠宝；财富珍视；珍藏
+- **enrich** v. 充实，使丰富；使富有
+- **incentive** n. 激励；刺激；动力
+- **decent** adj. 体面的；像样的；正派的
+- **accent** n. 口音；重音；强调；特点 v. 强调；重读；带······口音讲话
+- **property** n. 所有物；财产；不动产，房地产
+- **appropriate** adj. 适当的，合适的
+- **suitable** adj. 适合的，适宜的
+- **suit** n. 套装；西服；诉讼 v. 适合；合（某人心意
+- **outfit** n. 全套服装；全套装备 v. 装备；供给服装
+- **suite** n. 套房(尤指酒店的豪华套房）；套家具；一批随员
+- **possess** v. 拥有，具有
+- **fund** n. 基金；资金▪ v. 为······提供资金
+- **refund** n. 退款，返还款 v. 退还，退（款）
+- **crisis** n. 危机，危急关头
+- **budget** n. 预算_ v. 编人预算
+- **target** n. 对象，目标
+- **mortgage** n. 按揭（由银行等提供房产抵押借款）；按揭贷款 v. （向银行等）抵押（房产）
+- **profit** n. 利润；好处 v. 获益，得到好处
+- **benefit** n. 优势；益处 v. 使受益
+- **pension** n. 养老金，退休金
+- **premium** n. 保险费；额外费用
+- **expense** 费用，花费
+- **dispense** v. 分配，分发；提供
+- **expenditure** n. 花费，开支；耗费
+- **monopoly** n. 垄断；垄断者；垄断商品
+- **policy** n. 政策，方针；原则
+- **stock** n. （商店的）现货，存货；股票；家畜 v. 储存
+- **livestock** n. 性蓄，家蓄
+- **stack** n. 一叠；大量_ v. （使）放成整齐的一叠（或一擦、一堆）
+- **valuable** adj. 宝贵的；贵重的
+- **evaluate** v. 评价，评估
+- **emphasis** n. 强调；重视；重要性
+- **synthesis** n. 综合；结合，合成
+- **highlight** n. 最突出（或最精彩、最激动人心）的部分 v. 突出；强调
+- **limelight** n. 公众关注的焦点
+- **grave** n. 垃墓 adj. 严重的；严肃的
+- **aggravate** v. 使严重，使恶化；激怒
+- **grant** n. 拨款，补助金 v. 给予；准予；承认
+- **grind** v. 磨碎；使锋利 n. 刺耳的摩擦声；苦差事
+- **grid** n. 网格；输电网
+- **grieve** v. 悲伤，悲痛；使伤心
+- **relieve** v. 减轻，缓和（不快或痛苦）
+- **alleviate** v. 减轻，缓解
+- **calculate** v. 计算，核算；估计，推测
+- **counter** n. （商店、银行等的）柜台；计算器 v. 反驳。 adv. 相反地，反对地
+
+### 原书第 20 页
+
+- **account** n. 账户；账目；说明 v. 认为是，把······视为
+- **accountant** n. 会计，会计师
+- **accountable** adj. 负有责任的
+- **discount** n. 折扣 v. 打折扣，打折出售
+- **counterpart** n. 职位（或作用）相当的人对应的事物
+- **counterfeit** v. 伪造；仿造 n. 仿造品 adj. 伪造的
+- **counteract** v. 抵制；抵消；抵抗
+- **boycott** n. 抵制行动 v. 拒绝购买：抵制
+- **encounter** v. 遭遇；偶然碰到遇，邂逅；遭遇
+- **confront** v. 面对；对抗
+- **transaction** n. 交易
+- **transit** n. 运输，运送
+- **transform** v. 使改变形态
+- **transplant** v. 移种；移植；（使)迁移 n. 移植
+- **transfer** v. （使)转移；搬迁；调动 n. 转移；搬迁；调动
+- **transient** adj. 短暂的；临时的 n. 过往旅客：临时工
+- **transparent** adj. 透明的；易懂的
+- **apparent** adj. 明显的；显而易见的
+- **opaque** adj. 不透明的；难理解的
+- **consume** v. 消耗，耗费
+- **resume** v. 重新开始；继续
+- **presume** v. 假设，假定；设想
+- **hypothesis** n. 假说，假设；猜想
+- **assume** v. 假定，认为；承担；就职
+- **resemble** v. 看起来像，与······相似
+- **assemble** v. 聚集；组装
+- **similar** adj. 相像的，相仿的，类似的
+- **similarity** n. 相像性，相似点
+- **assimilate** v. 透彻理解；吸收；（使）同化
+- **absorb** v. 吸收；理解；使全神贯注
+- **absurd** adj. 可笑的，荒彦的
+- **appease** v. 安抚，抚慰
+- **console** v. 安慰，慰籍 n. 操纵台，仪表板
+- **solemn** adj. 冷峻的，表情严肃的；庄重的
+- **solitary** adj. 唯一的；单独的；孤单的
+- **solo** n. 独唱；独奏；单人表演▪ adj. 独自的；独唱的
+- **silence** n. 寂静；沉默． v. 使安静；压制
+- **mute** v. 消音；减音。 adj. 沉默的；无声的 n. 静音
+- **assist** n. 助攻 v. 帮助，协助
+- **persist** v. 坚持；维持；保持；持续存在
+- **insist** v. 坚持；强调
+- **consist** v. 由······组成（或构成）
+- **resist** v. 抵制；阻挡；反抗，抵抗
+- **consistent** adj. 连续的；一贯的；一致的
+- **subsistence** n. 勉强维持生活
+- **transistor** n. 晶体管
+- **constant** adj. 持续不断的；始终如一的 n. 常量
+- **instant** adj. 立即的，立刻的；即食的 n. 瞬间
+- **instantaneousrinsten** adj. 立刻的，立即的
+- **immediate** adj. 立即的，立刻的；目前的；迫切的
+- **mediate** v. 调停；调解；找到方法
+- **medium** adj. 中等的 n. 媒介；手段，方法
+- **amid** prep. 在······过程中；在·····中
+- **midst** n. 中部；中间
+- **medieva** adj. 中世纪的；古老的
+- **middle-class** adj. 中产阶级的 n. 中产阶级
+- **midday** n. 中午；正午
+- **midwife** n. 助产士；接生员；产婆
+- **intermediate** n. 中 adj. 中间的；中等的级学生
+- **intermediary** n. 中间人；调解人
+- **overtime** n. 加班（时间)；加班费；加时
+- **overtake** v. 超过，赶上；突然发生
+- **overthrow** n. 推翻，打倒
+- **overflow** 漫出，溢出；挤满了人
+
+### 原书第 21 页
+
+- **oversee** v. 监督；监视
+- **overhaul** n. 检修；改造 v. 彻底检修；超过
+- **overcome** v. 克服；解决；战胜
+- **overhear** v. 偶然听到；无意中听到
+- **overseas** adj. 外国的；海外的。 adv. 在国外
+- **override** v. 否决，推翻；比······更重要； 凌驾于
+- **overdue** adj. 延误的；（到期）未付的，未做的；过期的
+- **comprehension** n. 理解（力）；理解测试
+- **comprehensive** adj. 综合的，全面的；详尽的
+- **overnight** adv. 在夜间：一夜之间，突然 adj. 突然的，一夜之间的
+- **overturn** v. 倾倒，倾覆；推翻
+- **turnover** n. 营业额，成交量；人事变更率；人员流动率
+- **plunge** v. 使突然前冲（或下落），震荡；骤降；投入 n. 突然跌落，暴跌；卷入
+- **slump** n. 骤降，猛跌；萧条 v. 倒下；骤降
+- **lump** n. 块；肿块；隆起 v. 把······归并在一起
+- **bump** n. 碰撞(声）；肿块碰撞；颠皱而行
+- **dump** n. 垃圾场 v. 丢弃，倾倒
+- **slash** v. 砍，劈；大幅削减 n. 砍，劈；伤口
+- **assign** v. 委派，指派；分配
+- **signify** v. 代表；表示；象征；要紧
+- **significant** adj. 重大的，重要的；显著的
+- **resign** v. 辞职，辞去
+- **appoint** v. 任命，委任，安排；确定
+- **designate** v. 指派；指定；标明
+- **nominate** v. 提名；任命，指派
+- **nominal** adj. 名义上的；有名无实的；很小的
+- **culminate** v. 告终，结束
+- **nickname** n. 掉号，外号 v. 给······起掉号 n. 信件；报道；派遣；发送
+- **dispatch** v. 派遣；发送
+- **patch** n. 斑；小块；补丁
+- **abuse** n. 滥用；虐待 v. 滥用；虐待
+- **abolish** v. 废除，废止
+- **abnormal** adj. 反常的；变态的；畸形的
+- **abort** v. （使）流产；（使)天折；中止
+- **inborn** adj. 天生的，先天的
+- **appreciate** v. 欣赏；理解；感激
+- **depreciate** v. 贬值；贬低；轻视
+- **approach** n. 方式，方法；接近 v. 接近；对付
+- **attach** v. 系；贴；绑；固定；附
+- **detach** v. 拆卸；分开，脱离
+- **tangible** adj. 有形的；可触摸的
+- **intangible** adj. 无形的；难以形容（或理解、度量）的
+- **stick** v. 粘贴；粘住；卡住；将······刺人；容忍枝条
+- **strike** v. 击，撞；黑工；突然想到 n. 黑工；袭击；击打
+- **adhere** v. 黏附；附着；坚持；遵守
+- **cling** v. 抓紧，紧抱；粘住，附着；依恋
+- **abide** v. 遵守；容忍
+- **comply** v. 遵守；服从，顺从
+- **obedient** adj. 顺从的，服从的
+- **acupuncture** n. 针刺疗法，针灸
+- **accord** n. 符合；协议；正式协议 v. 给予 （与…·····一致，相符
+- **accordingly** adv. 相应地；因此，从而
+- **discord** n. 不一致；不和，纷争
+- **record** n. 记录；记载 v. 记录；录制
+- **document** n. 文件，公文；文档 v. 记录，记载
+
+## Unit 7（原书 p.22–p.25）
+
+### 原书第 22 页
+
+- **accommodate** v. 为（某人）提供住宿；容纳；适应
+- **adapt** v. 使适应，使适合；改造；改编
+- **adopt** v. 收养；采用；采取，采纳
+- **accustom** v. 使习惯；使适应
+- **custom** n. 习惯；习俗，风俗；光顾
+- **customs** n. 海关；关税
+- **customer** n. 顾客，客户，消费者
+- **client** n. 顾客，客户
+- **patron** n. 赞助人，赞助商；顾客
+- **sponsor** n. 赞助者，赞助商；倡议者 v. 赞助，资助；提交（法案等）
+- **spontaneous** adj. 自发的；自然的
+- **exhaust** v. 使筋疲力尽；用完，耗尽
+- **weary** adj. 疲劳的，疲倦的，疲急的
+- **labo** n. 劳动；劳动力
+- **leisure** n. 空闲，闲暇
+- **fatigue** 疲乏，疲劳，劳累
+- **obese** adj. 雕肿的，虚胖的，病态肥胖的
+- **feasible** adj. 可行的，行得通的
+- **feasibility** n. 可行性，可能性
+- **ponder** v. 沉思，考虑，琢磨
+- **response** n. 回答，答复；反应，响应
+- **responsive** adj. 反应快的，灵敏的，积极 （回应）的
+- **feedback** n. 反馈意见（或信息）
+- **echo** v. n. 回声；反响；共鸣
+- **correspond** v. 相一致，符合，类似于··· 通信
+- **restore** v. 恢复；修复；重新采用；归还
+- **lounge** 机场等的）等候室；公共休息室；起居室 v. 懒洋洋地站（或坐、躺）着
+- **shelter** n. 遮蔽，屁护；底护所；避难所 v. 为…·····提供底护所：收容：躲避
+- **haven** n. 安全的地方；避难所
+- **harbo** n. 海港，港口▪ v. 底护；怀有
+- **slum** n. 贫民篇，贫民区；非常脏乱的
+- **tend** v. 往往会：趋于，倾向；照管，护理
+- **attend** v. 出席，参加；照顾
+- **contend** v. 主张，认为；竞争，争夺
+- **contention** n. 争吵，争执；看法，观点
+- **intend** v. 打算，计划，想要：意指
+- **intent** n. 意图，目的。 adj. 热切的；专注的
+- **intention** n. 打算；意图，目的
+- **extend** v. 延伸：延长；扩展
+- **extensive** adj. 广阔的；大量的；广泛的
+- **stretch** n. 丨 v. 伸展，舒展；拉紧；拉长片：（连续的）一段时间：伸展
+- **space** n. 外层空间；太空；空间
+- **extent** n. 程度；大小；范围
+- **scale** n. 规模，程度；等级 v. 攀登，到达······顶点
+- **pattern** n. 模式，方式；榜样；图案，花样；模型
+- **dimension** n. 维（构成空间的因素）；尺寸；规模；范围；方面
+- **mention** v. 提到；写到：说到 n. 提及，说起
+- **measure** n. 措施，方法；程度；判断；衡量 v. 测量；估量，判定
+- **apt** adj. 恰当的；易于······，有······倾向的
+- **opt** v. 选择，挑选
+- **optiona** adj. 可选择的，非强制的
+- **optical** adj. 视力的；视觉的；光学的；有助于视力的
+- **optimal** adj. 最佳的；最适宜的
+- **optimum** adj. 最佳的；最适宜的
+- **compulsory** adj. 强制的，强迫的
+- **discipline** n. 训练，管教；纪律；学科，科目 v. 训练；管教
+- **punctual** adj. 准时的，守时的
+
+### 原书第 23 页
+
+- **principal** n. 校长；首长。 adj. 最重要的，主要的
+- **methodology** n. 方法，原则
+- **ideal** adj. 完美的；理想的；最合适的
+- **doctrine** n. 教义，主义；学说，信条
+- **dogma** n. 教义；信条；教条
+- **hospitable** adj. 好客的，热情的
+- **cordial** adj. 热情友好的 n. 果汁
+- **acquire** v. 获得，得到
+- **acquisition** n. 获得，习得；购得物；购置
+- **inquire** v. 询问，打听
+- **require** v. 需要；要求
+- **prerequisite** n. 先决条件，前提，必备条件
+- **plea** n. 悬求；辩解；借口
+- **request** v. n. 请求，要求
+- **quest** n. 探索；寻找；追求(幸福等） v. 探索；探求
+- **questionnaire** n. 调查表，调查问卷，问卷
+- **pursue** v. 追求；致力于；追捕
+- **power** n. 权力，权势，职权；力量，动力；电力 v. 驱动，推动；（使）迅猛移动
+- **willpower** n. 意志力
+- **force** n. 力量；武力；影响力；部队 v. 强迫；使发生
+- **enforce** v. 强制执行，强行实施（法律或规定）
+- **oblige** v. 迫使，强制；帮忙
+- **reinforce** v. 加强，强化；加固
+- **enhance** v. 提高；增强；增进
+- **advance** n. 进展，进步；前进；上涨，提高 v. 前进，向前移动；进步，发展；促进；提前
+- **underdeveloped** adj. 不发达的，欠发达的；发育不全的
+- **boost** n. 帮助；激励；提高 v. 使增长，使兴旺
+- **boast** n. 引以为豪的事物，感到骄傲的事物 v. 自夸，自吹自擂；有（值得自豪的东西）
+- **exaggerate** v. 夸张，夸大，言过其实
+- **overstate** v. 夸大，夸张，言过其实
+- **state** n. 状态；国家；政府；州_ v. 陈述，说明：声明 adj. 国家的；州的
+- **memory** n. 回忆，记忆；记忆力；存储器
+- **memorise** v. 记住，熟记
+- **memo** n. 备忘录
+- **commemorate** v. 纪念；庆祝，为…举行纪念活动
+- **memoria** n. 纪念碑；纪念物；纪念品 adj. 纪念的；谭念的
+- **monument** n. 纪念碑；遗址，遗迹；名胜古迹
+- **recall** n. 记忆力；召回， v. 回忆起，回想起；召回
+- **remind** v. 提醒；使想起
+- **reminder** n. 勾起回忆的事物，起提醒作用的事物；提示单，通知单
+- **mindset** n. 观念模式；思维倾向
+- **represent** v. 代表；相当于；描述
+- **replace** v. 代替，取代；以······替换，更换
+- **displace** v. 取代，替代；移动，挪开；撤职，免职
+- **servant** n. 仆人；（公司或机构的）雇员，职员
+- **observe** v. 注意到；观察；遵守
+- **reserve** n. 储备（量）；（动植物）保护区 v. 预订；保留
+- **conserve** v. 节约；保护；保存，保留 n. 果酱；蜜饯
+- **conservative** n. 保守党党员；保守党支持者 adj. 保守的；守旧的；保守党的
+- **deserve** v. 值得；应得，应受
+- **preserve** v. 保护；保存 n. 专门领域；果酱；腌菜
+- **partner** n. 配偶；搭档；合伙人；同伴 v. （在跳舞、游戏等中）结成伙伴，做搭档
+- **estimate** n. 估计，估算：估价 v. 估算，估计
+- **underestimate** n. 低估；轻视 v. 低估；轻视
+
+### 原书第 24 页
+
+- **reckless** adj. 鲁葬的，不顾后果的，轻率的
+- **intimate** adj. 亲密的，亲近的；私人的 n. 知己，密友 v. 暗示，提示
+- **inmate** n. （蓝狱或精神病院等的）同住者；同狱犯人
+- **approximate** adj. 大约的，近似的 v. 近似，接近
+- **proximity** n. （时间或空间）接近，邻近，靠近
+- **ultimate** n. 最好的事物，极品，精华 adj. 最后的，最终的；根本的
+- **imitate** v. 模仿，仿效
+- **simulate** v. 假装，装作；模仿；模拟
+- **stimulate** v. 促进；激发，激励；刺激
+- **simultaneous** adj. 同时发生（或进行）的，同步的
+- **flap** n. 拍打，振（翅） v. 拍击，摆动；振 （翅）
+- **flip** v. 使快速翻转；抛挪；浏览 n. 轻抛；筋斗，空翻；浏览 adj. 轻率的；轻浮的
+- **grip** n. 紧握；影响力；理解 v. 紧握；使感兴趣；对······有强烈影响
+- **grope** v. 摸索；搜索 n. 摸
+- **rope** n. 粗绳；绳索 v. 用绳子捆
+- **groan** n. 呷吟声；哼哼声電呷吟；抱怨，发牢骚
+- **moan** n. 呷吟声；抱葱呷吟；抱葱
+- **complain** v. 抱怨，埋怨；投诉
+- **glance** n. 一督；扫视见 v. 臀一眼；扫视；浏览
+- **peep** n. 偷偷一督 v. 巍视，偷看
+- **glitter** v. 闪烁，闪光 n. 闪烁，闪耀
+- **litter** v. 使凌乱；乱扔 n. 垃圾；废弃物；杂物
+- **gaze** n. 凝视，注视 v. 町着看，凝视
+- **blush** n. 脸红 v. （因难为情而）脸红；感到羞愧
+- **flush** n. 脸红；潮红；冲（抽水马桶） v. 发红；脸红；冲洗
+- **glare** n. 刺眼的强光；视 v. 目而视；发出刺眼的强光
+- **glimpse** n. 一督，飞快的一看；短暂的感受 （或体验、体会） v. 见，看一眼；开始理解
+- **stare** n. v. 叮着着：凝视；注视
+- **scan** n. 扫描检查；浏览_细看，审视；浏览；扫描
+- **scandal** n. 丑行，丑闻，可耻的行为
+- **dazzle** n. 耀眼炫目． v. 使目炫，使眼花 （美貌、技能等）使倾倒
+- **scratch** n. （皮肤或物体表面上的）划痕；刮（或擦、抓）的刺耳声；挠痒 v. 挠，择（痒处）；抓破，抓伤（皮肤）
+- **scrape** n. 刮，铲；刮擦声；擦伤，擦痕 v. 刮掉，削去；擦伤，蹭破
+- **scrap** n. 碎片；一点点；废品，废弃材料；争吵 v. （因不切实际而）放弃；抛弃；报废；打架
+- **scrub** v. 擦洗；刷洗 n. 擦洗；刷洗；木丛；矮树丛
+- **democratic** adj. 民主的，民主政体的；民主制的；平等的
+- **democracy** n. 民主；民主政体；民主制度
+- **category** n. 种类，范畴
+- **cater** v. 提供饮食；满足，迎合
+- **delicate** adj. 易碎的，脆弱的；精巧的，精致的
+- **dedicate** v. 致力于，献身于；献给
+- **catalog** n. 目录 v. 列人目录，编目录
+- **index** n. 索引；卡片目录；指数；标志；指标 v. 为······编索引
+- **appetite** n. 胃口；爱好
+- **petition** n. 请愿(书）；正式请求，祈求 .祈求，请求；请愿
+- **frustrate** v. 使澳恼；使泪丧；使挫败；阻止
+- **accomplish** v. 完成；实现(尤指通过努力）
+- **achieve** 凭长期努力）达到（某目标、地位、标准）；成功；完成
+
+### 原书第 25 页
+
+- **victory** n. 胜利，成功
+- **triumph** n. 胜利；喜悦▪ v. 打败，战胜，成功
+- **tournament** n. 锦标赛；联赛
+- **champion** n. 冠军；第一名；优胜者
+- **feat** n. 业绩，功绩；壮举
+- **defeat** n. 失败；战胜，击败 v. 打败，战胜
+- **punch** n. 重拳击打；打孔机 v. 用拳猛击；（用打孔器等）打孔；按（键），压（按钮）
+- **technique** n. 技术；技巧；技艺；工艺
+- **technical** adj. 技术的；技巧的；工艺的
+- **craft** n. 手艺；工艺 v. 精心制作
+- **handicraft** n. 手工艺；手工艺品
+- **artifact** n. 人工制品，手工艺品
+- **jet** n. 喷气式飞机；喷嘴
+- **jerk** v. n. 急拉：猛推：痒然一动
+- **aviation** n. 航空（学）；飞机制造业
+- **preside** v. 主持（会议、仪式等）；担任（会议）主席
+- **reside** v. 居住，定居
+- **residence** n. 住所；居住；定居；（在他国的）居住权
+- **dwell** v. 定居；居住；（～老是想着（详述，劳切）
+- **inhabit** v. 居住在·····；栖居于···
+- **habitat** 动植物的）生活环境；（动物的）栖息地
+- **settle** v. 安顿，定居；解决
+- **address** n. 住址；演讲 v. 演说；解决，处理
+- **tackle** v. 应付，解决（难题或局面）；与······交涉 n. （足球等中的）抢断球
+- **cope** v. 应付，处理
+- **solve** v. 解决，处理
+- **resolve** n. 决心_ v. 解决（问题或困难）；下决心，决定
+- **dissolve** v. （使）溶解；解除；（使)消失
+- **soluble** adj. 可溶的，易溶解的；可解决的
+- **trace** n. 踪迹，痕迹；遗迹 v. 追；（通过调查）找到，发现
+- **rail** n. 栏杆；铁轨，轨道，铁路
+- **trail** n. 踪迹，痕迹；（乡间的）小路 v. 跟踪，追踪；拖，拉
+- **derail** v. （使）脱轨，出轨；阻挠，破坏
+- **logic** n. 思维方式：解释方法；逻辑
+- **analogy** n. 类比；比
+- **analysel-yze** v. 分析
+- **dialog** n. 对话，对白
+- **ideology** n. 思想（体系）；思想意识
+- **spirit** n. 精神，心灵；情绪，兴致
+- **inspire** v. 激励，鼓励；激起，唤起
+- **inspiration** n. 灵感
+- **aspire** v. 追求，渴望；有志于
+- **conspire** v. 共谋；密谋
+- **expire** v. 到期，过期，失效；（任期） 届满；死亡
+- **gasp** n. 喘息，倒抽气 v. 喘息；气呼呼地说
+- **cease** v. 停止，终止，终了
+- **suspend** v. 悬，挂；暂停，中止
+- **pendulum** n. 钟摆；（主张、信念等的）摇摆不定
+- **appendix** n. 阑尾；（书末的）附录
+- **postpone** v. 延迟，延期
+- **symphony** n. 交响乐，交响曲
+- **melody** n. 旋律，曲调；悦耳的音乐
+- **symptom** n. 征兆；症状
+- **symposium** n. 专题讨论会；研讨会
+- **sympathy** n. 同情；赞同，支持
+- **sympathetic** adj. 同情的，有同情心的；赞同的
+- **mercy** n. 仁慈，宽容；幸运，恩惠
+- **pathetic** adj. 可怜的，可悲的；令人怜惜的
+- **naive** adj. 幼稚的，轻信的；天真的，率直的
+- **innocent** adj. 清白的，无罪的；天真的；无知的
+
+## Unit 8（原书 p.26–p.29）
+
+### 原书第 26 页
+
+- **fold** v. 折叠，对折；包裹 n. 禮，痕；折叠部分
+- **unfold** v. （使）展开，打开；展示；发生，发展
+- **undo** v. 打开；消除，取消，废止；打败
+- **wrinkle** n. 皱纹；禮皱，皱痕 v. （使脸上） 起皱纹，皱起；（使）起皱
+- **zigzag** v. 曲折前进
+- **overlap** v. 部分重叠，交叠 n. 重叠部分，重叠数量；重叠时间
+- **lay** v. 安放，放置；下（蛋），产（卵）；提出，提交 adj. 外行的，非专业的；世俗的
+- **lay-off** n. 解雇，裁员
+- **layer** n. 层，表层；层次，阶层 v. 把··· 分层堆放；铺一层：·····；把（头发）分层剪短
+- **layman** n. 非专业人员，门外汉，外行人
+- **amateur** n. 业余爱好者，外行 adj. 业余的
+- **veteran** n. 老兵，退伍军人；经验丰富的人，老手
+- **sophisticatedso** adj. 见多识广的；老练的；复杂的，精密的，先进的
+- **layout** n. 布局：设计：版面编排，版面设计
+- **relay** n. 轮班，轮换；接力赛；转播设备 v. 传达，传递；转播（广播或电视信号）；重铺
+- **delay** n. 延期；耽摘，延误，延迟（或耽摘拖延）的时间 v. 延迟，延期，推迟
+- **deputy** n. 副手，副职；代理
+- **vice** adj. 代理的；副的罪行，邪恶行径；恶习，恶行
+- **outline** n. 提纲，纲要；梗概；轮廓 v. 概述；提出…………·的纲要；画…··.．的轮廓
+- **outlook** n. 景色；前景：观点：世界观；人生观
+- **outlet** n. 专营店，经销店；折扣店；出路，表现机会；出口
+- **inner** adj. 里面的，向内的，内部的，接近中心的；内心的，未表达出来的
+- **outer** adj. 外表的，外边的，外部的
+- **indoor** adj. 室内的；在户内进行的，在室内用的
+- **outdoor** adj. 户外的，室外的
+- **turnout** n. 出席人数，到场人数；投票人数
+- **inward** adj. 内心的，精神的；向内的 adv. 向内；向中心
+- **outward** adj. 表面的，外表的；外出的；向外的 adv. 朝外面，向外
+- **interior** n. 内部。 adj. 内部的，里面的
+- **exterior** n. (尤指建筑物的）外部，外观外面的，外部的
+- **internal** adj. 内部的；内政的；国内的
+- **external** adj. 外部的，外界的，外来的；对外的
+- **outcome** n. 结果，成果
+- **outbreak** n. （暴力、疾病等坏事的）爆发，突然发生
+- **output** n. （人、机器、机构的）产量，输出量输出
+- **input** n. 投入资源(指时间、知识、思想等）；投入，输入 v. 输入（信息）
+- **yield** n. 产量；利润 v. 出产；产生；屈服
+- **vacant** adj. 空着的，未被占用的；（职位） 空缺的
+- **blank** adj. 空白的，空的；范然的，没有表情的 n. 空白处，空格． v. 突然记不起 （脑子里）突然一片空白；不理踩
+- **yacuum** n. 真空；（用真空吸尘器所做的）清洁；空白；空虚
+- **evacuate** v. （把人从危险的地方）疏散，转移，撤离；排泄
+- **vacation** n. 假期，休假 v. 度假，休假
+- **vocation** n. 工作，职业；使命感；天职
+
+### 原书第 27 页
+
+- **excursion** 尤指集体度假时的）远足，短途旅行
+- **expedition** n. 远征，探险；考察队，探险队；短途出行
+- **commute** n. 上下班的路程，通勤 v. 上下班往返，通勤；减形
+- **shuttle** v. 穿梭，往返运送 n. 来往于两地之间的航班（或班车、火车）
+- **trek** v. 徒步旅行，远足；艰苦跋涉
+- **wreck** n. 沉船，失事船；遭严重损毁的车辆 （飞机、火车等） v. 破坏，糟踢；使毁坏 （船只）失事
+- **voyage** n. 航行；(尤指）航海，航天 v. 航行；远行；(尤指)远航
+- **yoga** n. 瑜伽
+- **tread** n. 步态，脚步声 v. 踩，踏；行走
+- **wander** v. 排何，闲逛，漫步；走神；（河流、道路等）蛇蜓曲折
+- **linger** v. 继续存留；逗留，排回；拖延，磨蹭
+- **stroll** n. v. 散步，闲逛，溜达
+- **dart** v. 猛冲，突进，飞奔；一眼 镖，飞镖；猛冲，突进，飞奔
+- **sneak** v. 偷偷地走，溜；偷偷地做
+- **crawl** n. 缓慢移动，徐行；自由泳，爬泳 v. 爬，爬行；（车辆）缓慢行进
+- **creep** v. 疑手疑脚地移动；葡萄行进，爬行；蔓延
+- **cripple** v. 使残废；使成癌子；严重毁坏 n. 残疾人；癌子
+- **climb** v. 攀登；上升 n. 攀登；增值
+- **chase** v. n. 努力获取；追赶；追求
+- **prey** n. 猎物；受害者_ v. 捕食；欺凌，坑骗
+- **predator** n. 捕食性动物；掠夺者；弱肉强食者
+- **stumble** v. 跌跌撞撞地走，满册而行；伴脚；（不顺畅地）说，读，演奏
+- **stump** n. 树桩；残根，残段
+- **stun** v. 使昏迷：使震惊
+- **supplement** n. 增补物，补充物；附录；增刊 v. 增补，补充
+- **complement** n. 补充物；补充 v. 补充；使相配；使完美
+- **implement** v. 执行，贯彻，实施 n. 工具
+- **compensate** v. 偿还，补偿
+- **addict** n. 吸毒成瘾的人；对······着迷的人
+- **indulge** v. （使）沉溺于，放纵；参与
+- **obsess** v. 使痴迷；使·····心神不宁；对·····过分担心
+- **predict** v. 预言，预测
+- **dictate** n. 命令，规定 v. 口述；强制规定；支配
+- **dictator** n. 独裁者；霸道的人
+- **contradict** v. 反驳，驳压：与…···矛盾
+- **contradiction** n. 矛盾，不一致；反驳
+- **contrary** n. 相反，对立面 adj. 相反的，相对的
+- **contrast** n. 明显的差异；对比 v. 对比，对照
+- **deny** v. 否认：拒绝
+- **defy** v. 违抗（法律或规则）
+- **envy** v. &忌妒；羡慕
+- **jealous** adj. 妒美的；忌妒的；珍惜的
+- **resent** v. 对······感到愤恨（不满）
+- **consent** v. n. 同意，准许
+- **recognise** v. 认识；辨别出；承认；意识到
+- **cognitive** adj. 认知的；感知的
+- **aware** adj. 意识到的，察觉到的
+- **beware** v. 当心，注意，谨防
+- **conscious** adj. 意识到的，注意到的；清醒的
+- **identify** v. 认出，识别；确定；表明身份
+- **identity** n. 身份；特性；一致，相同
+- **identica** adj. 完全相同的
+- **journa** n. 期刊，日报；日记
+- **journalism** n. 新闻业；新闻工作
+- **coverage** n. 新闻报道；覆盖范围
+- **edit** n. 编辑 v. 编辑，校订
+- **version** n. 样式；版本；说法
+
+### 原书第 28 页
+
+- **fiction** n. 小说；虚构的事
+- **episode** n. 插曲，一段情节：一集
+- **literary** adj. 文学的；适于文学作品的
+- **literal** adj. 字面意义的；完全按原文的缺乏想象力的
+- **press** n. 出版社；印刷(机)；新闻界 v. 压，挤，推；督促
+- **oppress** v. 压迫，压制；使烦恼，压抑
+- **impress** v. 使钦佩，使敬仰；给······留下深刻印象
+- **repress** v. 克制，抑制，压制，镇压
+- **depress** v. 使泪丧；使萧条；按下；降低
+- **suppress** v. 镇压，压制，抑制
+- **distress** n. 悲痛，痛苦；忧虑；困苦． v. 使痛苦；使忧虑
+- **agony** n. 极大的痛苦；苦难
+- **misery** n. 痛苦，悲惨；穷困
+- **withstand** v. 承受，经受住；抵挡
+- **notwithstanding** adv. conj. 尽管如此
+- **withdraw** v. （使)退出；取消；撤回；提取 （存款）
+- **withhold** v. 拒绝给；隐满；抑制
+- **rim** n. （圆形物的）边沿：眼镜框 v. 环绕······的边缘
+- **grim** adj. 严肃的；令人泪丧的
+- **trim** adj. 整齐的；苗条的 v. 修剪，修饰 n. 修剪：饰物
+- **mow** v. 割，修剪
+- **clip** n. 夹子；回形针；片段；修剪 v. 夹住；修剪；碰撞
+- **chop** v. 切碎；砍，劈；削减；取消 n. 猪 （或羊等）排；砍，
+- **boundary** n. 边界，分界线，界限
+- **margin** n. 页边空白；利润；差额；余地
+- **edge** n. 边缘；刀刃；（微弱的）优势
+- **verge** n. 路缘：频于_ v. 接近，频于
+- **average** n. 平均水平；平均数 adj. 平均 （数）的；平常的_ v. 平均为
+- **prejudice** n. 偏见，成见，歧视 v. 使有偏见；损害
+- **bias** n. 偏心，偏见，偏爱 v. 使有偏见
+- **ambiguous** adj. 模棱两可的，不明确的
+- **equity** n. 公平，公正；股票；资产净值
+- **equate** v. 等同
+- **adequate** adj. 足够的，充分的；合乎需要的
+- **equivalent** adj. 等值的；等同的 n. 等同物；等价物
+- **equation** n. 方程式，等式；相等
+- **arrogant** adj. 傲慢的，自大的
+- **eloquent** adj. 雄辩的，能言善辩的
+- **hostile** adj. 敌意的，敌视的
+- **anxious** adj. 焦虑的；渴望的
+- **dreadfu** adj. 可怕的，令人畏惧的
+- **dread** v. 非常害怕；极为担心，恐惧 adj. 可怕的
+- **shrewd** adj. 善于判断的；敏锐的，精明的
+- **critic** n. 批评家，评论家
+- **criterion** n. （批评判断的）标准，准则
+- **confident** adj. 自信的；有把握的
+- **cynical** adj. 惯世嫉俗的；悲观的；怀疑的
+- **confidentia** adj. 机密的，保密的；神秘的，隐秘的
+- **courageous** adj. 勇敢的，有胆量的
+- **encourage** v. 支持；鼓励，激励
+- **discourage** v. 使气馒，使灰心；阻止
+- **coward** n. 儒夫，胆者
+- **timid** adj. 胆小的，羞的
+- **intimidate** v. 恐吓；威胁；使害怕，使失去信心
+- **threat** n. 威胁，恐吓；凶兆
+- **elegant** adj. 优美的，高雅的；巧妙的
+- **grace** n. 优雅，体面；宽限期；恩宠 v. 为······增色，美化
+- **luxury** n. 奢华，奢侈；奢侈品
+- **extravagant** adj. 奢侈的；挥霍的；过度的
+
+### 原书第 29 页
+
+- **liable** adj. 可能（易于）······的；负有偿付责任的
+- **credible** adj. 可信的，可靠的
+- **skeptical** adj. 表示怀疑的；不相信的
+- **dubious** adj. 怀疑的；无把握的，拿不准的；可疑的
+- **decide** v. 决定；选定
+- **vain** adj. 徒劳的；自负的
+- **vicious** adj. 区险的；恶毒的；恶劣的
+- **coarse** adj. 粗糙的；大颗粒的；粗鲁无礼的
+- **slip** v. 滑（倒）；溜走；下降 n. 滑倒；差错，疏漏；纸条
+- **rough** adj. 粗糙的，粗略的；粗野的；艰难的
+- **tough** adj. 坚强的；艰苦的，艰难的；严厉的；强硬的
+- **ordeal** n. 磨难，折磨；煎熬
+- **ridiculous** adj. 可笑的；荒渗的
+- **restless** adj. 坐立不安的，待不住的；不耐烦的
+- **outgoing** adj. 爱交际的，外向的；将卸任的；向外的
+- **wary** adj. 小心的，谨慎的
+- **daring** adj. 勇敢的，敢于冒险的 n. 大胆，勇敢；胆量
+- **radiate** v. （使热、光、能量）辐射，放射；散发
+- **radiant** adj. 喜气洋洋的，容光焕发的；灿烂的；辐射的
+- **radioactive** adj. 放射性的，有辐射的
+- **silicon** n. 硅
+- **spark** n. 火花，火星；一丁点 v. 引发，触发
+- **sparkle** n. 闪烁的光；亮点 v. 闪烁；生气勃勃
+- **gleam** n. 微光；少量 v. 发微光，闪烁；流露出
+- **polish** n. 亮光剂；擦亮，磨光 v. 擦亮，抛光；修改，润色
+- **enlighten** v. 启发，开导；阐明
+- **delight** n. 高兴▪ v. （使)高兴；使愉快
+- **dilemma** n. （进退两难的）電境，困境
+- **trap** v. 使陷人困境 n. 陷阱，圈套；论计；困境
+- **strap** n. 带子 v. 用带子系（或捆、扎、扣)好
+- **strip** v. 脱光衣服；除去，剥去 n. （纸、金属、织物等）条，带
+- **stripe** n. 条纹；线条
+- **ignite** v. 点燃，（使）燃烧，着火
+- **illuminate** v. 照明，照亮；阐明，解释
+- **illusion** n. 幻想，错觉
+- **fantasy** n. 幻想，想象
+- **fantastic** adj. 极好的，了不起的；不切实际的
+- **fancy** v. 认为，想象；想要；自负 adj. 异常复杂的；精致的；绚丽的 n. 想象（力）；爱好
+- **consider** v. 仔细考虑；认为
+- **considerate** adj. 体贴的，体谅的；考虑周到的
+- **considerable** adj. 相当大（或多、重要等）的
+- **negotiate** v. 谈判，协商；达成（协议）
+- **hesitate** v. 犹豫；顾虑，疑虑
+- **tentative** adj. 不确定的；犹豫不决的，不确定的；暂定的
+- **raw** adj. 生的，未烹制的；原始的；不熟练的
+- **crude** adj. 粗略的；粗鲁的，粗俗的；天然的
+- **virgin** n. 处女；童男；新手 adj. 未开发的，原始状态的；贞洁的
+- **desire** n. 愿望；欲望；渴望 v. 渴望，期望
+- **desirable** 理想的；值得拥有的；值得做的
+- **radical** n. 激进分子。 adj. 激进的；根本的，彻底的
+- **extreme** adj. 极度的，极端的；严重的 n. 极端，极度
+
+## Unit 9（原书 p.30–p.32）
+
+### 原书第 30 页
+
+- **impair** v. 损害；削弱
+- **dismay** n. 灰心，丧气；惊憶． v. 使失望；使惊湾
+- **diminish** v. 减少.（使）减弱，降低；贬低
+- **desperate** adj. 拼命的；绝望的；非常需要的；危急的
+- **discrepancy** n. 差异；不符合，不一致
+- **destiny** n. 命运，天命，天数
+- **vulgar** adj. 粗俗的，粗野的；庚俗的
+- **garment** n. （一件）衣服
+- **glory** n. 荣誉；赞美；辉煌
+- **glorious** adj. 光荣的，辉煌的；壮丽的
+- **hono** n. 尊敬；荣幸；荣誉 v. 尊重（某 人）：给予表扬（或奖励、头衔、称号）
+- **challenge** v. 挑战；对······怀疑（或质疑） n. 挑战；质疑
+- **trigger** v. 引发，引起，触发 n. 扳机；起因，诱因
+- **lag** v. 发展缓慢；滞后，落后于
+- **lame** adj. 破的；没有说服力的
+- **tame** adj. （动物）训服的；温顺的 v. 驱服；制服
+- **melt** v. （使）融化，（使）熔化
+- **range** n. 一系列；范围；种类；山脉 v. （在一定范围内）变化
+- **arrange** v. 安排；整理，排列
+- **engage** v. 参加；吸引（某人的兴趣）；雇用，聘用
+- **pregnant** adj. 怀孕的；意味深长的
+- **divorce** n. v. 离婚；分离
+- **single** adj. 单一的；单人的，单身的 n. 单程票；单身者；单曲
+- **dual** adj. 双重的，两部分的
+- **duplicate** v. 复制，复印 adj. 复制的，副本的 n. 复制品，副本
+- **deliberate** adj. 故意的，蓄意的；从容不迫的 v. 仔细考虑，深思熟虑
+- **liberate** v. 解放；使自由，使摆脱约束（或限制）
+- **statue** n. 雕塑，雕像
+- **contemplate** v. 考虑；沉思，深思熟虑
+- **digest** n. 文摘，摘要 v. 消化；领悟，理解
+- **reproduce** v. 复制；再生产；再现；繁殖
+- **couple** n. 两人；一对，夫妇；几个 v. 连接，结合
+- **coupon** n. 优惠券
+- **prestige** n. 威望，声望
+- **reputation** n. 名声，名誉
+- **renown** n. 名誉，声誉
+- **notable** adj. 值得注意的；显著的，显要的
+- **noteworthy** adj. 值得注意的；显著的，重要的
+- **anonymous** adj. 匿名的，不知姓名的；无特色的
+- **notorious** adj. 声名狼籍的，臭名昭著的
+- **esteem** n. v. 尊重；敬重
+- **dignity** n. 尊严；庄重，体面；自尊心
+- **indignant** adj. 愤怒的，愤愤不平的
+- **indigenous** adj. 土生土长的，本地的
+- **reveal** v. 揭示；透露，展现，显露
+- **revelation** n. 被揭露的真相；披露，揭露
+- **release** v. n. 释放；发布，发行
+- **veil** n. 面纱；薄薄的遮盖层 v. 戴面纱；遮掩
+- **unveil** v. 为······揭幕；将······公之于众，展示
+- **mask** n. 面具；伪装，掩饰 v. 掩饰，遮盖
+- **disclose** v. 揭露，透露，泄露
+- **enclose** v. 把······围起来；随信附上
+- **closet** n. 壁橱 adj. 隐藏（身份等）的
+
+### 原书第 31 页
+
+- **conceal** v. 隐藏，隐满；掩盖
+- **disguise** v. 伪装，掩饰 n. 伪装物
+- **fabricate** v. 编造，捏造；制造
+- **fabric** n. 织物，布料；（社会、机构、建筑物等的）结构
+- **texture** n. 质地；手感；口感
+- **lubricate** v. 给······上润滑油；使润滑
+- **grease** n. 油脂 v. 给······加润滑油；在··· 上涂油
+- **temporary** adj. 暂时的，临时的；短暂的
+- **contemporary** n. 同代人；同龄人— adj. 同时代的，当代的
+- **temporal** adj. 时间的；短暂的；世俗的
+- **occasion** n. 特殊场合；时机
+- **coincide** v. 同时发生；相符，一致
+- **coincidence** n. 巧合：同时发生
+- **incidence** n. 发生率
+- **incident** n. 事件；（两国间的）冲突
+- **incidental** adj. 附带发生的，次要的；非有意的 n. 附带事件
+- **complex** adj. 复杂的；难以理解的 n. （类型相似的）建筑群
+- **complexion** n. 面色，气色
+- **perplex** v. 使困惑，使费解
+- **complicate** v. 使复杂化
+- **intricate** adj. 错综复杂的；难理解的
+- **intrinsic** adj. 固有的，内在的，本质的
+- **instinct** n. 本能，天性；直觉
+- **distinguish** v. 区分；使出众
+- **distinction** n. 差别，区别；特点，特质，不同凡响
+- **distinct** adj. 清晰的，明白的；截然不同的
+- **distinctive** adj. 独特的，有特色的
+- **extinguish** v. 熄灭，扑灭；使破灭
+- **extinct** adj. 不再存在的，绝种的；绝迹的
+- **bewilder** v. 使糊涂，使迷惑
+- **baffle** v. 使困惑；难住
+- **confuse** v. 使糊涂，使迷惑；（将······ 混淆
+- **diffuse** v. 普及；散布；渗透 adj. 扩散的，弥漫的
+- **refute** v. 驳斤；反驳，否认
+- **disperse** v. （使)分散；传播，散布
+- **authority** n. 权威；权力；批准
+- **authorisel-ize** v. 批准；授权
+- **copyright** n. 版权；著作权
+- **authentic** adj. 真正的；真实的；逼真的
+- **entitle** v. 使······有权利或资格
+- **virtual** adj. 事实上的；虚拟的
+- **absolute** adj. 完全的；绝对的
+- **sheer** adj. 完全的，纯粹的；陡哨的 adv. 垂直地；陡哨地
+- **complete** adj. 完全的，彻底的；完整的 v. 完成；填写（表格）
+- **practicable** adj. 可行的，行得通的
+- **malpractice** n. 读职，玩忽职守
+- **practical** adj. 实际的；实用的 n. 实践课
+- **genuine** adj. 真的；真诚的
+- **generous** adj. 慷概的，大方的；宽宏大量的
+- **genius** n. 天才；天资
+- **elite** n. 社会精英 adj. 精英的
+- **ingenious** adj. 巧妙的；心灵手巧的；善于创造发明的
+- **nuisance** n. 令人讨厌的人或事物
+- **intelligent** adj. 聪明的；智能的
+- **intellect** n. 智力高的人；(尤指高等的） 智力
+- **intelligence** n. 智力；情报
+- **intelligible** adj. 易懂的，容易理解的
+- **sharp** adj. 锋利的；清晰的；敏锐的
+- **blunt** adj. 不锋利的，钝的；直言不违的
+- **blunder** n. 愚奏的错误 v. 犯愚奏的错误
+- **giant** adj. 巨大的；伟大的 n. 巨人；大公司
+- **gigantic** adj. 巨大的，庞大的
+- **immense** adj. 极大的，巨大的
+
+### 原书第 32 页
+
+- **commence** v. 开始；着手
+- **enormous** adj. 巨大的，庞大的
+- **mighty** adv. 非常
+- **almighty** adj. 全能的；极大的；全能者
+- **lofty** adj. 魏峨的；崇高的，高尚的
+- **fragment** n. 碎片；片段 v. 使破裂
+- **fragile** adj. 脆弱的，易碎的；虚弱的
+- **frantic** adj. 紧张忙乱的，手忙脚乱的；发狂似的
+- **fraction** n. 小部分，少量
+- **fracture** v. 折断，破裂’ n. 骨折，断裂
+- **frame** n. 框架；骨架 v. （给）装框架；制定
+- **framework** n. 构架，框架
+- **flame** n. 火焰 v. 燃烧；（因强烈情绪而） 变红
+- **flare** n. （短暂的）旺火；闪光 v. 燃烧；闪耀，闪光
+- **fluid** n. 液体，流体 adj. 流动的
+- **solid** adj. 固体的；结实的，坚实的 n. 固体
+- **watertight** adj. 防水的；无解可击的
+- **consolidate** v. 使加强，使巩固；合并
+- **solidarity** n. 团结
+- **flatter** v. 讨好，奉承
+- **flutter** v. n. 飘动；挥动
+- **fluent** adj. 流利的，熟练的，流畅的
+- **affluent** adj. 富裕的
+- **original** adj. 起初的；首创的 n. 原件
+- **originate** v. 起源，发源；创立
+- **region** n. 地区.区域
+- **sacred** adj. 神圣的
+- **worship** n. v. 崇拜；爱慕
+- **cult** n. 狂热，风尚，热潮；异教团体 adj. 受到狂热崇拜的
+- **idol** n. 偶像
+- **athlete** n. 运动员
+- **derive** v. 起源于；来自
+- **deprive** v. 剥夺，使丧失
+- **thrive** v. 兴旺发达，繁荣；茧壮成长
+- **contrive** v. 设法做到；策划；发明，设计
+- **retrieve** v. 取回；挽回；检索（储存于计算机的信息）
+- **peculiar** adj. 怪异的，奇怪的；特殊的
+- **exotic** adj. 异国情调的；奇异的
+- **weird** adj. 怪异的
+- **acquaint** v. 使熟悉，使了解
+- **alien** n. 外星人；外国人。 adj. 陌生的；外国的
+- **isolate** v. （使）隔离，孤立
+- **drama** n. 戏剧；戏剧性事件
+- **comedy** n. 喜剧；幽默
+- **tragedy** n. 悲惨的事，悲剧
+- **disaster** n. 灾难；不幸
+- **feeble** adj. 虚弱的，衰弱的
+- **lean** v. 倾斜；倚靠。 adj. 瘦且健康的
+- **shiver** v. n. （因寒冷、恐惧、激动等） 颜抖，哆
+- **tremble** v. &因紧张、激动、惊慌等）颠抖，哆嗦；极担心
+- **tender** adj. 温柔的；（食物）嫩的；脆弱的
+- **vulnerable** adj. 脆弱的；易受······伤害的
+- **feature** n. 特色，特点，特征 v. 以：为特色
+- **trait** n. （人的个性的）特征，特点
+- **bacteria** n. 细菌
+- **virus** n. 病毒
+- **germ** n. 细菌，微生物，病菌
+- **allergic** adj. 过敏的
+- **chemica** n. 化学品— adj. 化学的
+- **initiate** v. 开始，发起，创始；使了解
+- **initiative** n. 主动性，积极性；主动权；倡议
+- **initial** adj. 最初的，开始的
+- **embark** v. 上船；开始
+- **launch** v. 开始从事，发起；发射 n. （航天器的）发射；（产品的）上市：（事件的）发起
+- **minimum** n. 最小值；最少量 adj. 最低的；最小的
+
+## Unit 10（原书 p.33–p.38）
+
+### 原书第 33 页
+
+- **maximum** n. 最大量；最大限度 adj. 最高的；最多的
+- **minimal** adj. 极小的，极少的
+- **miniature** n. 微 adj. 微型的，小型的型画
+- **minority** 少数；少数民族
+- **minimisel-ize** v. 使减少到最低限度，使最小化；低估
+- **maximisel-ize** v. 使增加到最大限度；充分利用
+- **major** adj. 主要的；重大的大学的）主修科目，专业
+- **mass** n. 大量；群众 v. 聚集 adj. 大批 的；数量极多的
+- **massive** adj. 大而重的；巨大的，强大的
+- **tiny** adj. 极小的，微小的
+- **parameter** n. 范围，界限；参数
+- **metric** n. 度量工 adj. 米制的；公制的具，衡量指标
+- **geometry** n. 几何(学）；几何形状
+- **symmetry** n. 对称
+- **cemetery** n. 墓地，公墓
+- **diameter** n. 直径
+- **thermometer** n. 温度计
+- **paradise** n. 天堂；乐园(指美好的环境）
+- **paradox** n. 论；矛盾的人（或事物、情况）
+- **orthodox** adj. 传统的，正统的
+- **parade** n. 游行；阅兵；炫耀 v. 游行；炫耀
+- **patrol** v. 巡逻，巡查
+- **cruise** v. 乘船游览 n. 乘船游览：航行
+- **patriot** n. 爱国者
+- **collide** v. 碰撞，相撞；抵触，冲突
+- **clash** n. 冲突；不协调；撞击声 v. 冲突 争论
+- **crash** n. 撞 v. 碰撞，撞击，坠毁；暴跌车，碰撞
+- **parasite** n. 寄生虫；靠他人为生的人
+- **paradigm** n. 范例，典范，样式
+- **sense** n. （对重大事情的）感觉，意识；见识；理智 v. 感觉到，意识到，觉察出
+- **sensible** adj. 明智的，合理的；可感觉到的，明显的
+- **sensitive** adj. 善解人意的；敏感的
+- **sensation** n. 知觉，感觉；轰动
+- **sentiment** n. （基于情感的）观点，看法；情绪
+- **nonsense** n. 胡扯，胡言乱语；毫无意义的话
+- **intensive** adj. 加强的；密集的；彻底的；十分细致的
+- **intense** adj. 很大的，十分强烈的；激烈的
+- **dense** adj. 密集的，密的
+- **condense** v. 凝结；压缩；浓缩
+- **capital** n. 首都；资本，资金 adj. 大写的
+- **capacity** n. 容量；能力
+- **capable** adj. 有能力的；能力强的
+- **capture** v. 捕获 n. （被）捕获
+- **captive** adj. 被监禁的 n. 因徒
+- **capsule** 装药物的）胶囊；太空舱
+- **caption** 图片、漫画等的）说明文字 （电视屏幕上的）学幕；标题
+- **clutch** v. 紧握，抓紧_ n. 控制；离合器
+- **cape** n. 披风，斗蓬；呷角
+- **escape** v. 逃跑；逃避，摆脱 n. 逃跑
+- **cabin** n. 小木屋；船舱；客舱
+- **cabinet** n. 内阁；储藏柜，陈列柜
+- **cable** n. 缆绳；电缆
+- **crush** v. 压碎，揭碎；镇压狭小空间中）拥挤的人群；迷恋
+- **smash** n. 破碎 v. 打碎；猛击；粉碎
+- **shatter** v. （使)破碎，碎裂；使极为惊湾难过
+
+### 原书第 34 页
+
+- **ashameo** adj. 衡愧的，羞愧的；尴尬的
+- **collapse** n. v. 倒塌，坍塌；崩溃
+- **elapse** v. （时间）消逝，流逝
+- **dome** n. 弯顶，圆屋顶；圆顶状物
+- **Catholic** adj. 天主教的 n. 天主教徒
+- **chapel** n. 小教堂
+- **domestic** adj. 本国的，国内的；家用的；家庭的
+- **dominate** v. 支配，统治，控制，影响；（在比赛中）占有优势，占据主动
+- **dominance** n. 优势；支配，控制
+- **predominate** v. （在数量上）占优势：占主导地位
+- **predominant** adj. 显著的；盛行的；占优势的，主导的
+- **control** v. 指挥；控制，支配 n. 管理，控制，支配
+- **manipulate** v. 操纵，控制；（熟练地）操作，使用
+- **moderate** v. （使)缓和；（使）减轻；节制，克制 adj. 适度的，中等的；温和的；有节制的 n. 持温和观点的人
+- **accelerate** v. （使)加速，加快
+- **tolerate** v. 容忍，容许；忍受，忍耐
+- **endure** v. 忍受；持续存在
+- **duration** n. 持续，持续时间
+- **tenure** n. 任期，任职
+- **evaporate** v. （使）蒸发，挥发；（逐渐） 消失
+- **vanish** v. 突然消失；不存在
+- **hamper** v. 妨碍；阻止
+- **hinder** v. 妨碍，阻碍
+- **obstacle** n. 障碍，阻碍
+- **prevent** v. 阻止，阻碍
+- **exclude** v. 不包括，不放在考虑之列；把 ·····排斤在外
+- **conclude** v. 得出结论：总结：结束
+- **eliminate** v. 排除，消除；（比赛中）淘汰
+- **convenience** n. 方便，便利；便利设施
+- **handy** adj. 手边的，就近的；方便的，便利的
+- **convince** v. 使确信；使信服；说服
+- **automate** v. 使自动化
+- **automatic** n. 自动换挡汽车 adj. 自动的，自动化的；无意识的
+- **vehicle** n. 交通工具，车辆；手段，工具
+- **saddle** n. 马鞍；（自行车或摩托车的）车座 v. 给（马）备鞍
+- **pedal** n. （自行车等的）踏板；（钢琴、风琴等的）踏板 v. 骑自行车；踩踏板
+- **pedestrian** n. 行人，步行者。 adj. 行人的；平庙乏味的
+- **array** n. 大量；排列排列
+- **display** v. 陈列，展出，展示；显露，显示 n. 陈列，展览；展示，表演
+- **exhibit** n. 展览品，陈列品 v. 展出，陈列
+- **inhibit** v. 阻止，阻碍；抑制；使拘束
+- **prohibit** 禁止；阻止
+- **choke** v. （使)室息，卡住；（使)硬壹；堵塞 n. 室息；硬
+- **embrace** v. 拥抱；包括，包含；欣然接受
+- **mobile** adj. 可移动的
+- **emotion** n. 情感，情绪
+- **rational** adj. 合理的，理性的；理智的
+- **irrationa** adj. 不合理的，不理性的
+- **motivate** v. 成为……····的动机；激发，激励
+- **motel** n. 汽车旅馆
+- **promote** v. 促进，推动；提升；推销
+- **remote** adj. 遥远的；疏远的；远程的
+- **prompt** adj. 立即的 v. 促使；激励 n. 提示
+- **impromptu** adj. adv. 无准备的地；即兴的地
+- **agitate** v. 鼓动，扇动；使焦虑不安；搅动
+- **antagonism** n. 对抗情绪；敌对；敌意
+- **impetus** n. 动力；推动
+
+### 原书第 35 页
+
+- **pulse** n. 脉搏 v. 搏动，跳动
+- **locomotive** n. 机车；火车头。 adj. 移动的，运动的
+- **loom** v. 赫然聋现；(尤指）令人惊恐地隐现；显得突出；逼近 n. 织布机
+- **boom** n. 繁荣，激增；流行_ v. 繁荣；隆隆作响
+- **babyboom** n. 生育高峰（期）
+- **flourish** v. 繁荣；兴旺；苗壮成长
+- **bloom** v. 开花；兴旺 n. 花朵
+- **gloom** n. 忧郁，愁闷，无望；幽暗，黑暗，昏暗
+- **elect** v. 选举，推选；选择，决定（做某事
+- **select** v. 选择；挑选
+- **collective** adj. 集体的，共有的，共同的
+- **neglect** v. 疏于照顾；忽视，不予重视；疏漏，疏忽忽略，忽视
+- **negligible** adj. 可以忽视的，微不足道的，不值一提的
+- **negligent** adj. 疏忽的；放松的；漫不经心地
+- **ignore** v. 忽视，对······不予理会，不予理踩
+- **ignorant** adj. 无知的，愚味的；很无礼的
+- **annoy** v. 使恼怒，使生气；打扰
+- **notion** n. 观念，想法
+- **lecture** n. （通常指大学里的）讲座，讲课，演讲 v. （尤指在大学里）开讲座，讲授，讲课
+- **dialect** n. 方言，土话
+- **dispute** n. 争论，辩论；纠纷 v. 对·.· 表示异议（或怀疑）
+- **debate** n. v. 争论，辩论
+- **beat** v. 打败（某人）；敲打 n. 跳动（声）；击鼓声；振翅声
+- **whip** n. 鞭子_ v. 鞭策；鞭打
+- **bat** v. 用球 n. 球棒，球拍，球板；蝙蝠板（棒）击（球）：泛眼
+- **combat** n. 战斗，搏斗；打仗 v. 与··· 搏斗，战斗
+- **conflict** n. 抵触，冲突，矛盾；战争 v. 矛盾，冲突，抵触
+- **impart** v. 传授；告知
+- **tuition** n. 学费；教学
+- **intuition** n. 直觉力；（一种）直觉
+- **depart** v. 离开；出发，启程
+- **quit** v. 停止，放弃：离职
+- **partial** adj. 部分的，局部的；偏祖的
+- **department** n. 部；司；局；处；系；（医院的）科；部门
+- **apartment** n. 公寓
+- **flat** adj. 平坦的，平的；无趣的 n. 公寓
+- **terrace** n. 露天平台，阳台
+- **pasture** n. 牧场_ v. 放牧
+- **ranch** n. 牧场，大农场
+- **particle** n. 颗粒，微粒；极小量
+- **particular** adj. 特别的；特定的；挑剔的 n. 细节
+- **apart** adv. 相隔，分开。 adj. 分离的
+- **compartment** n. （客车车厢内的）隔间 （家具等的）分隔间
+- **partition** n. 隔断；分割 v. 将······隔开；分割
+- **decorate** v. 装饰，装修
+- **core** n. 核儿；核心。 adj. 最重要的；主要的
+- **ornament** n. 装饰；装饰品 v. 装饰，点缀
+- **cosmetic** adj. 表面的；装门面的；化妆用的；美容的 n. 化妆品，美容品
+- **make-up** 化妆品；组成，构成；性格特点
+- **structure** v. 系统安 n. 结构，构造排；精心组织
+- **construct** v. 修建；建造
+- **instruct** v. 命令，指示；教授，传授（技能等）
+- **establish** v. 建立，创立，设立
+
+### 原书第 36 页
+
+- **erect** v. 建造；创立；竖立 adj. 垂直的；… 直立的
+- **architecture** n. 建筑学；建筑风格；结构
+- **architect** n. 建筑师，设计师；创造者
+- **infrastructure** n. 基础设施；基础建设
+- **tank** n. 坦克；（购放液体或气体的）箱 v. 彻底失败；破产
+- **bullet** n. 子弹，弹丸
+- **navy** n. 海军；海军部队
+- **corps** n. 军，兵团；一群人
+- **military** adj. 军事 n. 军人；军队；军方的；武装的
+- **militant** n. 激进 adj. 好战的；激进的分子
+- **siege** n. 包围，围攻；封锁
+- **besiege** v. 围困；包围
+- **attack** v. n. 袭击，攻击；批评
+- **tactic** n. 策略，手段；战术
+- **tact** n. （处事、言谈等）老练，圆通，得体；机敏
+- **contact** v. 联系，联络，联系，联络；触摸，接触
+- **intact** adj. 完好无损的，完整的
+- **assault** v. 猛烈攻击，袭击 n. 攻击，袭击
+- **insult** n. 唇骂；悔唇 v. 唇骂；冒犯
+- **consult** v. 咨询；请教；商议，商量；查阅
+- **counsel** n. 律师；法律顾问 v. 提供专业咨询；建议
+- **condolence** n. 吊喧，哀
+- **convention** n. 习俗，惯例；大会
+- **convene** v. 聚集，集合；开会
+- **convey** v. 表达，传递；传送，运送
+- **survey** n. 调查；测量 v. 调查；审视
+- **invest** v. 投资，投入
+- **investigate** v. 调查，侦查；研究
+- **investigator** n. 调查者，侦察员
+- **census** n. （官方的）统计，人口普查，人口调查
+- **consensus** n. 共同意见，一致看法，共识
+- **unanimous** adj. （决定或意见）一致的，一致同意的
+- **reconcile** v. 使和谐一致，协调；使和解，和好；将就，妥协
+- **retreat** v. n. 撤退；退却
+- **repel** v. 击退.驱逐；推开，赶走，驱除
+- **expel** v. 把······开除；驱逐出境；排出
+- **propel** v. 推动，驱动；迫使，驱使
+- **compel** v. 强迫，迫使；引起（反应）
+- **squeeze** n. &压，挤，捏
+- **direct** v. 指导，指挥— adj. 笔直的；直接的
+- **directory** n. 名录；电话簿 （计算机的）目录
+- **connect** v. （使)连接；联结；接通
+- **associate** n. 同事；伙伴 adj. 副的 v. 联想，联系；交往
+- **link** v. 连接，联系 n. 环节
+- **junction** n. （公路或铁路的）交叉路口；汇合处，结合处
+- **conjunction** n. 连词；结合，同时发生
+- **mingle** v. （使）与······结合；使混合；使联结
+- **combine** v. （使)联合，（使）结合
+- **tie** n. 领带；联系 v. 系；使紧密结合
+- **relevant** adj. 紧密相关的，切题的；有意义的
+- **integrate** v. （使)合并，（使)结合；（使）成为一体
+- **integral** adj. 必需的；不可或缺的
+- **integrity** n. 诚实正直；完整，完好
+- **disintegrate** v. 解体；分裂；瓦解
+- **concrete** adj. 具体的；有形的 n. 混凝土
+- **emigrate** v. 移居国外；移民
+- **migrate** v. 迁徒；移居，迁移
+- **immigrate** v. （从外地）移居；移民
+- **immigrant** n. （外来）移民；外侨
+- **emigrant** n. 移居外国的人；移民
+
+### 原书第 37 页
+
+- **candidate** n. 候选人；应试者
+- **recruit** n. 新兵，新成员_ v. 招募（新兵）；吸收（新成员） v. 招（生），吸收（成员）；注册，登记
+- **roll** n. 卷；名单 v. 滚动
+- **register** n. 名册，登记薄 v. 登记，注册
+- **participate** v. 参与，参加
+- **anticipate** v. 预料，预期；预见；期望
+- **antique** n. 古物，古董’ adj. 古老的；古董的
+- **ancient** adj. 古代的；古老的
+- **explode** v. 爆炸；激增
+- **explore** v. 勘查；探索；研究，探讨
+- **exploit** v. 利用；开发，开采 n. 英勇事迹，壮举
+- **tap** v. 轻敲，轻 n. 水龙头；阀门；轻拍 拍；利用；开发
+- **tub** n. 盒；盆，缸；浴缸
+- **utilise** v. 使用，利用
+- **utility** n. 公用事业；实用，效用；实用程序
+- **appliance** n. 家用器具；家用电器
+- **mechanic** n. 机械师；机械修理工；技工
+- **equip** v. 配备；装备；使有所准备；使有能力
+- **gadget** n. 小器具；小装置 v. 安装，设置
+- **screw** n. 螺丝（钉） v. 用螺丝钉固定；拧紧
+- **scrutiny** n. 仔细检查；认真彻底的审查
+- **employ** v. 雇用；应用，运用
+- **deploy** v. 部署，调度（军队或武器）；有效地利用
+- **plausible** adj. 似乎有道理的；似乎可信的
+- **abstract** n. 摘要，概要 adj. 抽象 （派）的 v. 提炼，提取
+- **extract** v. 取出；提取 n. 提取，摘录；提取物
+- **contract** n. 合同，契约 v. 与······订立合同；缩小
+- **subtract** v. 减去，减掉
+- **attract** v. 吸引；引起
+- **distract** v. 转移（注意力）；使分心
+- **drag** v. 拖，拉，拽 n. 累赞
+- **tow** n. （车、船等的）牵引，拽 v. （用绳索或链条）拖，拉，牵引
+- **haul** v. 拉，拖，拽；用力缓慢挪动到（某处） n. 大批脏物；很高的得分；旅程；拉，拖，拽
+- **accumulate** v. 积累，积聚；（数量）逐渐增加
+- **cumulative** adj. 聚积的，积累的；累计的
+- **centralise** v. 使······处于中央的控制之 下，集权控制
+- **concentrate** n. 浓缩物 v. 集中，专心于
+- **dynamic** n. 动力 adj. 精力充沛的，充满活力的
+- **energy** n. 精力；活力；干劲；力量；能量
+- **animate** v. 使具活力，使生气勃勃 adj. 有生命的；有活力的，有生气的
+- **activate** v. 使活动；激活；使活化
+- **battery** n. 电池
+- **enthusiastic** adj. 热心的，热情的
+- **indifferent** adj. 冷漠的，不关心的
+- **differentiate** v. 区分，区别
+- **sober** adj. 未喝醉的，清醒的 v. 使清醒
+- **soda** 苏打汽水
+- **passion** n. 激情，热情
+- **compassion** n. 同情；怜
+- **compass** n. 指南针；范围
+- **compact** adj. 紧密的；密集的；敦实的 v. 压紧，压实 n. 小型汽车；协定
+- **impact** n. 作用；影响；冲击力 v. 对······产生影响；冲击
+
+### 原书第 38 页
+
+- **influential** adj. 有影响力的
+- **compatible** adj. 兼容的，可共用的；可共存的；（因思想、志趣等相投而）关系好的
+- **tedious** adj. 枯燥乏味的；穴长的
+- **dull** v. 减轻；（使）变麻木；使迟钝；使不活泼 adj. 枯燥无味的；无聊的；不明亮的：迟钝的，愚笨的
+- **routine** n. 常规，惯例；例行公事；例行程序，例程 adj. 常规的，例行公事的
+- **agenda** n. （会议的）议程表，议事日程
+- **summary** n. 总结；概括，概要． adj. 总结性的：概括的，概要的
+- **sum** n. 金额，款项；总数 v. 总结，概括
+- **audit** n. 审计，稽核；（质量或标准的）审查，检查 v. 审计，稽核
+- **arithmetic** n. 算术；算术运算
+- **atlas** n. 地图册；地图集
+- **brochure** n. 手册，小册子
+- **leaflet** n. 传单；小册子
+- **graph** n. 图，图表，曲线图
+- **career** n. 生涯，职业；经历；事业
+- **carpenter** n. 木工；木匠
+- **carriage** 火车的）客车厢；四轮马车；运输
+- **carrier** n. 运输工具；运载工具；携带者
+- **cart** n. 手推车；购物车；运货马车
+- **caravan** n. 旅行拖车；大篷车；(尤指穿越沙漠的）旅行队，车队
+- **charge** n. 收费；控告；责任 v. 收（费）；控告；起诉；充电
+- **numerica** adj. 数字的；用数字表示的
+- **numerous** adj. 众多的；许多的
+- **innumerable** adj. 无数的，大量的，多得数不清的
+- **biology** n. 生物学
+- **antibiotic** n. 抗生素 adj. 抗生的；抗菌的
+- **biochemistry** n. 生物化学
+- **biotechnology** n. 生物科技
+- **biography** n. 传记
+- **autobiography** n. 自传
+- **expressway** n. （美国）高速公路
+- **halfway** adv. adj. 半途（的），中间 （的）
+- **subway** n. 地铁；地下通道
+- **convoy** v. 护送；护航
+- **envoy** n. 使者，使节；（谈判等的）代表
+- **tailor** n. 裁缝 v. 定做；调整
+- **curtail** v. 缩短；减缩
+- **detail** n. 细节，详情
+- **stitch** 缝纫的）一针，针脚；缝隆缝补
+- **stigma** n. 耻唇；羞耻
+- **lipstick** n. 口红；唇膏
+- **matter** n. 物质；问题 v. 重要
+- **materna** adj. 母亲的；母系的
+- **maternity** n. 母性；母亲身份；怀孕
+- **metaphor** n. 暗喻；隐喻
