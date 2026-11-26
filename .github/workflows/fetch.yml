@@ -1,0 +1,41 @@
+name: fetch-cet6
+on:
+  push:
+    paths:
+      - '.github/workflows/fetch.yml'
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download markdown
+        run: |
+          mkdir -p docs
+          curl -fsSL -o docs/01-core-words.md https://aka.doubaocdn.com/s/OUxgJHjDET
+          curl -fsSL -o docs/02-listening-notes.md https://aka.doubaocdn.com/s/4JDVeb6vFx
+          curl -fsSL -o docs/03-listening-script.md https://aka.doubaocdn.com/s/kzCKxyOtZ1
+          curl -fsSL -o docs/04-writing-notes.md https://aka.doubaocdn.com/s/zchZeLJ49h
+          curl -fsSL -o docs/05-writing-script.md https://aka.doubaocdn.com/s/qY9v7LhuwX
+          curl -fsSL -o docs/06-reading-notes.md https://aka.doubaocdn.com/s/YshZExUPKG
+          curl -fsSL -o docs/07-reading-script.md https://aka.doubaocdn.com/s/N0TNY7o3zJ
+          curl -fsSL -o docs/08-xiaoyan-handout.md https://aka.doubaocdn.com/s/TdffQhqiVd
+          curl -fsSL -o docs/09-templates-10.md https://aka.doubaocdn.com/s/obL4DT6I5x
+          wc -c docs/*.md
+      - name: build combined file
+        run: |
+          printf '%s\n\n' '# 英语六级考前急救资料库（9 份文字全文合订本）' '' '含核心词表、听力/阅读/写译课件要点与逐字稿、晓艳讲义、作文模版。' > docs/ALL-notes.md
+          for f in 01,02,03,04,05,06,07,08,09; do :; done
+          for f in docs/0*.md; do
+            printf '\n\n---\n\n' >> docs/ALL-notes.md
+            cat "$f" >> docs/ALL-notes.md
+          done
+          wc -c docs/ALL-notes.md
+      - name: commit
+        run: |
+          git config user.name "courseware-bot"
+          git config user.email "courseware-bot@users.noreply.github.com"
+          git add -A docs
+          git commit -m "add cet6 text library: 9 documents" || exit 0
+          git push
